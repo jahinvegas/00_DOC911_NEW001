@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOC911 — SIGNAL LOST</title>
+  <meta name="description" content="The signal has been lost. This dimension does not exist.">
+  <style>
+    :root {
+      --void: #000308;
+      --cyan-core: #00f5ff;
+      --text-prime: #e8f4ff;
+      --text-dim: rgba(150, 180, 220, 0.45);
+      --text-ghost: rgba(100, 140, 180, 0.55);
+      --glow-cyan: 0 0 20px rgba(0, 245, 255, 0.4), 0 0 60px rgba(0, 245, 255, 0.1);
+      --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--void);
+      color: var(--text-prime);
+      font-family: 'Courier New', monospace;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+    .scanlines {
+      position: fixed; inset: 0; pointer-events: none; z-index: 5;
+      background: repeating-linear-gradient(
+        0deg, transparent, transparent 2px,
+        rgba(0,245,255,0.01) 2px, rgba(0,245,255,0.01) 4px
+      );
+    }
+    .content {
+      text-align: center;
+      animation: hero-reveal 3s var(--ease-cinematic) 0.5s both;
+      z-index: 10;
+    }
+    @keyframes hero-reveal {
+      from { opacity: 0; transform: scale(0.95); filter: blur(10px); }
+      to { opacity: 1; transform: scale(1); filter: blur(0); }
+    }
+    .error-code {
+      font-size: clamp(6rem, 20vw, 15rem);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      background: linear-gradient(135deg, #fff 0%, var(--cyan-core) 50%, #7b2fff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+      line-height: 1;
+    }
+    .error-code::after {
+      content: '404';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #fff 0%, var(--cyan-core) 50%, #7b2fff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: blur(20px);
+      opacity: 0.4;
+    }
+    .error-subtitle {
+      font-size: clamp(0.8rem, 2vw, 1.2rem);
+      letter-spacing: 0.4em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      margin-top: 1.5rem;
+    }
+    .error-message {
+      font-size: clamp(0.65rem, 1.5vw, 0.9rem);
+      letter-spacing: 0.15em;
+      color: var(--text-ghost);
+      margin-top: 1rem;
+      font-style: italic;
+    }
+    .frequency {
+      font-size: clamp(1.5rem, 4vw, 2.5rem);
+      color: var(--cyan-core);
+      text-shadow: var(--glow-cyan);
+      margin-top: 2rem;
+      letter-spacing: 0.2em;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 3rem;
+      padding: 0.8rem 2rem;
+      border: 1px solid rgba(0,245,255,0.4);
+      background: rgba(0,245,255,0.05);
+      color: var(--cyan-core);
+      font-family: 'Courier New', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.3s var(--ease-cinematic);
+    }
+    .back-link:hover {
+      box-shadow: var(--glow-cyan);
+      border-color: var(--cyan-core);
+      transform: translateY(-2px);
+    }
+    .stars {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    }
+    .star {
+      position: absolute;
+      width: 2px; height: 2px;
+      background: #fff;
+      border-radius: 50%;
+      animation: twinkle 3s ease-in-out infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.8; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="stars" id="stars"></div>
+
+  <div class="content">
+    <div class="error-code">404</div>
+    <div class="error-subtitle">SIGNAL LOST</div>
+    <div class="error-message">The dimension you're looking for does not exist.<br>
+    Or perhaps — it hasn't been mapped yet.</div>
+    <div class="frequency">9,142 MHz — NO RESPONSE</div>
+    <a href="/" class="back-link">◈ RETURN TO CONSOLE ◈</a>
+  </div>
+
+  <script>
+    // Generate stars
+    const stars = document.getElementById('stars');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 3 + 's';
+      star.style.width = star.style.height = (Math.random() * 2 + 1) + 'px';
+      star.style.opacity = Math.random() * 0.5 + 0.2;
+      stars.appendChild(star);
+    }
+  </script>
+</body>
+</html>

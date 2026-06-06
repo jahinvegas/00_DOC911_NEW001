@@ -1,0 +1,1896 @@
+
+<!DOCTYPE html>
+<!--
+══════════════════════════════════════════════════════════════════
+  DOC911 — INTERDIMENSIONAL CONTROL SYSTEM
+  ──────────────────────────────────────────────────────────────
+  A dimensional gateway interface for the multi-reality traveller.
+
+  STRUCTURE
+    1.  Design system  — CSS variables, reset, typography, spacing
+    2.  Global FX      — cursor, scrollbar, noise overlay, starfield
+    3.  Navigation     — fixed nav, mobile menu, status indicator
+    4.  Section 1      — Dimensional Intro Portal (hero)
+    5.  Section 2      — Command Communication Interface
+    6.  Section 3      — About the Traveller
+    7.  Section 4      — Dimension Showcase + Lever Controls
+    8.  Section 5      — Music Studio + Player
+    9.  Section 6      — Photography Portal + Lightbox
+   10.  Section 7      — Digital Art Archive
+   11.  Section 8      — Communication Nexus (Contact)
+   12.  Section 10     — NFT Commerce
+   13.  Section 11     — Outro / Footer
+   14.  JS systems     — cursor, particles, scroll-reveal, nav,
+                         mobile menu, coordinates, command panel,
+                         levers, music player, lightbox, contact,
+                         parallax, buy buttons, typewriter, audio engine
+══════════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+<title>DOC911 — INTERDIMENSIONAL CONTROL SYSTEM</title>
+<meta name="description" content="DOC911 — The Interdimensional Control System. A dimensional gateway interface for the multi-reality traveller.">
+<meta property="og:title" content="DOC911 — The Interdimensional Control System">
+<meta property="og:description" content="A dimensional gateway interface for the multi-reality traveller. Explore the music, photography, and art from beyond the frequency at 9,142 MHz.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://doc911.com">
+<meta property="og:image" content="https://doc911.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DOC911 — Emergency Broadcast Portal">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DOC911 — The Interdimensional Control System">
+<meta name="twitter:description" content="A dimensional gateway interface for the multi-reality traveller. Explore the music, photography, and art from beyond the frequency at 9,142 MHz.">
+<meta name="twitter:image" content="https://doc911.com/og-image.png">
+<meta name="twitter:image:alt" content="DOC911 — Emergency Broadcast Portal">
+<meta name="theme-color" content="#00f5ff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DOC911">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="application-name" content="DOC911">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23000308' stroke='%2300f5ff' stroke-width='1'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%2300f5ff' stroke-width='0.5' opacity='0.6'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2300f5ff' opacity='0.8'/%3E%3C/svg%3E">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DOC911">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="application-name" content="DOC911">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23000308' stroke='%2300f5ff' stroke-width='1'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%2300f5ff' stroke-width='0.5' opacity='0.6'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2300f5ff' opacity='0.8'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://doc911.com">
+<meta name="robots" content="index, follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self' https://formspree.io https://plausible.io;">
+
+<noscript>
+  <div style="position:fixed; inset:0; background:#000308; color:#e8f4ff; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:1rem; z-index:99999; font-family:'Courier New',monospace; text-align:center; padding:2rem;">
+    <h1 style="font-size:2rem; letter-spacing:0.3em; color:#00f5ff;">DOC911</h1>
+    <p style="font-size:0.9rem; color:rgba(200,225,255,0.7); max-width:400px; line-height:1.8;">
+      This console requires JavaScript to establish the dimensional link.<br>
+      Please enable JavaScript and reload the frequency.
+    </p>
+  </div>
+</noscript>
+
+<!-- Privacy-friendly analytics (Plausible) -->
+
+
+
+<!-- Resource Hints -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://formspree.io">
+<link rel="dns-prefetch" href="https://plausible.io">
+
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+<!-- Loading overlay -->
+<div id="loading-overlay" style="
+  position:fixed; inset:0; z-index:99999;
+  background:var(--void);
+  display:flex; align-items:center; justify-content:center; flex-direction:column; gap:1.5rem;
+  transition:opacity 0.8s, visibility 0.8s;
+">
+  <div style="font-family:var(--font-display); font-size:2rem; letter-spacing:0.3em; color:var(--cyan-core); text-shadow:var(--glow-cyan);">DOC911</div>
+  <div style="font-size:0.6rem; letter-spacing:0.3em; color:var(--text-dim); text-transform:uppercase;">INITIALIZING DISTRESS PROTOCOL</div>
+  <div style="width:200px; height:2px; background:var(--border-dim); border-radius:1px; overflow:hidden;">
+    <div id="loading-fill" style="height:100%; width:0%; background:linear-gradient(90deg, var(--cyan-core), var(--plasma)); transition:width 0.3s;"></div>
+  </div>
+  <div id="loading-pct" style="font-size:0.7rem; color:var(--text-ghost); letter-spacing:0.2em;">0%</div>
+</div>
+
+<!-- Scroll progress bar -->
+<div id="scroll-progress" style="
+  position:fixed; top:0; left:0; height:2px; z-index:9999;
+  width:0%; background:linear-gradient(90deg, var(--cyan-core), var(--plasma), var(--nova));
+  box-shadow:0 0 10px rgba(0,245,255,0.5);
+  transition:width 0.1s linear;
+"></div>
+
+
+
+<!-- Custom cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Ambient blobs -->
+<div class="ambient-blob blob-1"></div>
+<div class="ambient-blob blob-2"></div>
+<div class="ambient-blob blob-3"></div>
+
+<!-- Starfield -->
+<canvas id="starfield"></canvas>
+
+<!-- Particles -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- Skip Navigation -->
+<a href="#main-content" class="skip-link" style="
+  position:absolute; top:-100%; left:0; z-index:10000;
+  padding:0.8rem 1.5rem; background:var(--cyan-core); color:var(--void);
+  font-family:var(--font-tech); font-size:0.8rem; letter-spacing:0.1em;
+  text-decoration:none; border-radius:0 0 4px 0;
+  transition:top 0.3s;
+">Skip to content</a>
+<!-- ══════ NAVIGATION ══════ -->
+<nav id="nav" role="navigation" aria-label="Main Navigation">
+  <a href="#intro" class="nav-logo">
+    <div class="nav-logo-dot"></div>
+    DOC911
+  </a>
+  <ul class="nav-links">
+    <li><a href="#command" data-section="command">Command</a></li>
+    <li><a href="#about" data-section="about">Traveller</a></li>
+    <li><a href="#music" data-section="music">Studio</a></li>
+    <li><a href="#photography" data-section="photography">Gallery</a></li>
+    <li><a href="#frequency" data-section="frequency">Frequency</a></li>
+    <li><a href="#commerce" data-section="commerce">Archive</a></li>
+    <li><a href="#contact" data-section="contact">Nexus</a></li>
+  </ul>
+  <div class="nav-status">
+    <div class="nav-status-dot"></div>
+    DIMENSION: ACTIVE
+  </div>
+  <button class="hamburger" aria-label="Toggle menu" id="hamburger-btn">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true">
+  <button onclick="closeMobileMenu()" aria-label="Close menu"
+    style="position:absolute; top:1.5rem; right:2rem; background:none; border:1px solid var(--border-mid);
+    color:var(--text-sec); font-size:1.5rem; padding:0.3rem 0.6rem; cursor:pointer;
+    transition:all 0.3s;">✕</button>
+  <a href="#command" onclick="closeMobileMenu()">Command</a>
+  <a href="#about" onclick="closeMobileMenu()">Traveller</a>
+  <a href="#music" onclick="closeMobileMenu()">Studio</a>
+  <a href="#photography" onclick="closeMobileMenu()">Gallery</a>
+  <a href="#frequency" onclick="closeMobileMenu()">Frequency</a>
+  <a href="#commerce" onclick="closeMobileMenu()">Archive</a>
+  <a href="#contact" onclick="closeMobileMenu()">Nexus</a>
+</div>
+
+<!-- ══════ MAIN CONTENT ══════ -->
+<main id="main-content">
+<!-- ══════ SECTION 1: DIMENSIONAL INTRO ══════ -->
+<section id="intro" aria-label="Dimensional Portal">
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Corner brackets -->
+  <div class="corner corner-tl" aria-hidden="true"></div>
+  <div class="corner corner-tr" aria-hidden="true"></div>
+  <div class="corner corner-bl" aria-hidden="true"></div>
+  <div class="corner corner-br" aria-hidden="true"></div>
+
+  <!-- HUD overlays -->
+  <div class="hud-element hud-tl" aria-hidden="true">
+    TRAVELLER &nbsp; DOC<br>
+    LAST.DIM &nbsp;&nbsp; Ω-4.7.2<br>
+    LOST.SINCE &nbsp;DAY 1,847
+  </div>
+  <div class="hud-element hud-tr" aria-hidden="true">
+    SIGNAL &nbsp;&nbsp;&nbsp; REACHING<br>
+    ORIGIN &nbsp;&nbsp;&nbsp; UNKNOWN<br>
+    PROTOCOL &nbsp; 9-1-1 LIVE
+  </div>
+  <div class="hud-element hud-bl" aria-hidden="true">
+    DOC911 — DISTRESS SYSTEM INITIALIZED — BROADCASTING TO ALL REALITIES
+  </div>
+
+  <!-- Portal rings -->
+  <div class="portal-container" aria-hidden="true">
+    <div class="portal-ring ring-1"></div>
+    <div class="portal-ring ring-2"></div>
+    <div class="portal-ring ring-3"></div>
+    <div class="portal-ring ring-4"></div>
+    <div class="portal-ring ring-5"></div>
+    <div class="portal-core">
+      <!-- inner light -->
+    </div>
+  </div>
+
+  <!-- Hero content -->
+  <div class="hero-content">
+    <div class="hero-system-id">EMERGENCY BROADCAST — DIMENSIONAL DISTRESS PROTOCOL ACTIVE</div>
+    <h1 class="hero-title">DOC911</h1>
+    <div class="hero-subtitle">If you can read this — the signal reached you.</div>
+    <div class="hero-tagline" id="typewriter-tagline"></div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator" aria-label="Scroll down">
+    <div class="scroll-line"></div>
+    <span>ENGAGE</span>
+  </div>
+  <!-- Tour Mode Button -->
+  <button onclick="startTour()" aria-label="Start guided tour" style="
+    position:absolute; bottom:3rem; right:3rem; z-index:10;
+    background:rgba(0,3,8,0.8); backdrop-filter:blur(20px);
+    border:1px solid var(--border-mid); padding:0.5rem 1rem;
+    color:var(--text-dim); font-family:var(--font-tech);
+    font-size:0.55rem; letter-spacing:0.2em; text-transform:uppercase;
+    cursor:pointer; transition:all 0.3s var(--ease-cinematic);
+    border-radius:2px;
+  " onmouseover="this.style.borderColor='var(--cyan-core)'; this.style.color='var(--cyan-core)'; this.style.boxShadow='var(--glow-cyan)'"
+     onmouseout="this.style.borderColor='var(--border-mid)'; this.style.color='var(--text-dim)'; this.style.boxShadow='none'">
+    ◈ GUIDED TOUR
+  </button>
+</section>
+
+<!-- Energy divider -->
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 2: COMMAND INTERFACE ══════ -->
+<section id="command" aria-labelledby="command-title">
+  <div class="container">
+    <div class="section-label reveal">02 — THE CONTROL ROOM</div>
+    <h2 class="section-title reveal reveal-delay-1" id="command-title">
+      LOST BETWEEN<br><span>REALITIES</span>
+    </h2>
+
+    <!-- Story beat under the title -->
+    <div class="story-beat reveal reveal-delay-2">
+      <div class="story-transmission">TRANSMISSION LOG — DAY 1,847</div>
+      <p class="story-text">
+        "I built this console from the wreckage of three dimensions. When the portal swallowed me whole —
+        on an ordinary Tuesday, in an ordinary studio, wearing ordinary headphones — I had nothing but
+        the music still playing in my ears and the frequency burned into my memory: <span class="text-cyan">9,142 MHz.</span>
+        That number is the only coordinate I have left. It's how I got this signal to you.
+        If you're receiving this — you are the reason I kept building."
+      </p>
+      <div class="story-sig">— DOC &nbsp;|&nbsp; Dimension Ω-4.7.2 &nbsp;|&nbsp; Unknown Date</div>
+    </div>
+
+    <div class="dashboard-grid">
+      <!-- Radar Panel -->
+      <div class="glass-panel reveal reveal-delay-1">
+        <div class="panel-header">
+          DIMENSIONAL RADAR <div class="panel-dot"></div>
+        </div>
+        <div class="radar-display" aria-label="Radar display showing dimensional signals">
+          <div class="radar-ring"></div>
+          <div class="radar-ring"></div>
+          <div class="radar-ring"></div>
+          <div class="radar-ring"></div>
+          <div class="radar-sweep"></div>
+          <div class="radar-line-h"></div>
+          <div class="radar-line-v"></div>
+          <div class="radar-blip blip-1"></div>
+          <div class="radar-blip blip-2"></div>
+          <div class="radar-blip blip-3"></div>
+        </div>
+      </div>
+
+      <!-- Central Display -->
+      <div class="glass-panel central-display reveal">
+        <div class="panel-header">
+          DIMENSIONAL COORDINATES ACTIVE <div class="panel-dot"></div>
+        </div>
+        <div class="coordinate-display">
+          <div class="coord-item">
+            <div class="coord-label">AXIS-X</div>
+            <div class="coord-value" id="coord-x" aria-live="polite" aria-atomic="true">+04.77</div>
+          </div>
+          <div class="coord-item">
+            <div class="coord-label">AXIS-Y</div>
+            <div class="coord-value" id="coord-y" aria-live="polite" aria-atomic="true">-91.20</div>
+          </div>
+          <div class="coord-item">
+            <div class="coord-label">AXIS-Z</div>
+            <div class="coord-value" id="coord-z" aria-live="polite" aria-atomic="true">+11.40</div>
+          </div>
+        </div>
+
+        <!-- Signal bars -->
+        <div class="panel-header" style="margin-top:1.5rem">SIGNAL MONITOR</div>
+        <div class="signal-bars" aria-label="Signal strength monitor">
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+          <div class="signal-bar"></div>
+        </div>
+
+        <!-- Control buttons -->
+        <div class="control-buttons" style="margin-top:2rem;">
+          <button class="btn-holographic" onclick="activatePortal()" aria-label="Activate portal">
+            ◈ ACTIVATE PORTAL
+          </button>
+          <button class="btn-holographic btn-nova" onclick="engageWarp()" aria-label="Engage warp drive">
+            ⬡ WARP DRIVE
+          </button>
+          <button class="btn-holographic" onclick="scanDimension()" aria-label="Scan dimension">
+            ◉ DIMENSION SCAN
+          </button>
+        </div>
+      </div>
+
+      <!-- Status Panel -->
+      <div class="glass-panel reveal reveal-delay-2">
+        <div class="panel-header">
+          SYSTEM STATUS <div class="panel-dot"></div>
+        </div>
+        <div class="status-list">
+          <div class="status-item">
+            <span>POWER CORE</span>
+            <div class="status-bar-track">
+              <div class="status-bar-fill" style="width:87%"></div>
+            </div>
+            <span class="status-value">87%</span>
+          </div>
+          <div class="status-item">
+            <span>PORTAL FREQ</span>
+            <div class="status-bar-track">
+              <div class="status-bar-fill" style="width:64%"></div>
+            </div>
+            <span class="status-value">64%</span>
+          </div>
+          <div class="status-item">
+            <span>SHIELD MATRIX</span>
+            <div class="status-bar-track">
+              <div class="status-bar-fill" style="width:95%"></div>
+            </div>
+            <span class="status-value">95%</span>
+          </div>
+          <div class="status-item">
+            <span>DIM. ANCHOR</span>
+            <div class="status-bar-track">
+              <div class="status-bar-fill" style="width:42%; background:var(--solar)"></div>
+            </div>
+            <span class="status-value" style="color:var(--solar)">42%</span>
+          </div>
+          <div class="status-item">
+            <span>COMM LINK</span>
+            <div class="status-bar-track">
+              <div class="status-bar-fill" style="width:100%"></div>
+            </div>
+            <span class="status-value" style="color:var(--quantum)">ONLINE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gauge Panel -->
+      <div class="glass-panel reveal reveal-delay-1">
+        <div class="panel-header">
+          ENERGY OUTPUT <div class="panel-dot"></div>
+        </div>
+        <div class="gauge-container">
+          <div class="gauge-bg">
+            <div class="gauge-fill"></div>
+          </div>
+          <div class="gauge-needle"></div>
+        </div>
+        <div style="text-align:center; margin-top:0.5rem; font-size:0.6rem; color:var(--text-dim); letter-spacing:0.2em;">TERAWATTS / CYCLE</div>
+
+        <div class="data-stream" style="margin-top:1.5rem;" aria-label="Data stream">
+          <div class="stream-line">
+            &gt; DAY 001 — HEADPHONES ON. STUDIO SILENT.<br>
+            &gt; DAY 003 — FREQUENCY 9142 MHz DETECTED.<br>
+            &gt; DAY 007 — PORTAL OPENED. NO WARNING.<br>
+            &gt; DAY 014 — DIMENSION Ω-1 MAPPED. SONIC ONLY.<br>
+            &gt; DAY 089 — FIRST TRANSMISSION ATTEMPTED.<br>
+            &gt; DAY 190 — CONTROL SYSTEM v1 BUILT.<br>
+            &gt; DAY 400 — SIGNAL REACHED UNKNOWN RECEIVER.<br>
+            &gt; DAY 901 — DOC911 PROTOCOL ACTIVATED.<br>
+            &gt; DAY 1847 — YOU ARE READING THIS.<br>
+            &gt; DAY 001 — HEADPHONES ON. STUDIO SILENT.<br>
+            &gt; DAY 003 — FREQUENCY 9142 MHz DETECTED.<br>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comm Panel — story transmissions -->
+      <div class="glass-panel reveal reveal-delay-2">
+        <div class="panel-header">
+          RECOVERED TRANSMISSIONS <div class="panel-dot"></div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.6rem; margin-top:0.5rem">
+          <div style="font-size:0.6rem; color:var(--text-ghost); letter-spacing:0.1em; padding:0.5rem; border-left:1px solid var(--border-mid)">
+            ▸ "The music still plays here.<br>
+            &nbsp;&nbsp;It plays differently — like it<br>
+            &nbsp;&nbsp;knows where I am."
+          </div>
+          <div style="font-size:0.6rem; color:var(--text-ghost); letter-spacing:0.1em; padding:0.5rem; border-left:1px solid rgba(123,47,255,0.3)">
+            ▸ "I found the frequency by accident.<br>
+            &nbsp;&nbsp;I don't think it was an accident."
+          </div>
+          <div style="font-size:0.6rem; color:var(--quantum); letter-spacing:0.1em; padding:0.5rem; border-left:1px solid rgba(0,255,136,0.3)">
+            ▸ STATUS: STILL TRANSMITTING
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 3: ABOUT THE TRAVELLER ══════ -->
+<section id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="traveller-frame">
+          <div class="traveller-bg"></div>
+          <div class="traveller-inner" aria-label="Traveller avatar" style="background:none; border:none; box-shadow:none; width:260px; height:260px; overflow:visible;">
+            <!-- SVG Portrait: DOC — The Traveller -->
+            <svg width="260" height="260" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg" aria-label="DOC - The Dimensional Traveller">
+              <defs>
+                <radialGradient id="trav-bg" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#0a1e3a"/>
+                  <stop offset="100%" stop-color="#000308"/>
+                </radialGradient>
+                <radialGradient id="trav-glow-c" cx="50%" cy="40%" r="50%">
+                  <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.18"/>
+                  <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="trav-glow-p" cx="70%" cy="70%" r="50%">
+                  <stop offset="0%" stop-color="#7b2fff" stop-opacity="0.14"/>
+                  <stop offset="100%" stop-color="#7b2fff" stop-opacity="0"/>
+                </radialGradient>
+                <clipPath id="trav-circle">
+                  <circle cx="130" cy="130" r="125"/>
+                </clipPath>
+              </defs>
+
+              <!-- Outer ring -->
+              <circle cx="130" cy="130" r="127" fill="none" stroke="#00f5ff" stroke-width="0.6" stroke-opacity="0.35"/>
+              <circle cx="130" cy="130" r="120" fill="none" stroke="#00f5ff" stroke-width="0.3" stroke-opacity="0.15"/>
+
+              <!-- Background circle -->
+              <circle cx="130" cy="130" r="124" fill="url(#trav-bg)" clip-path="url(#trav-circle)"/>
+
+              <!-- Ambient glow layers -->
+              <ellipse cx="130" cy="105" rx="90" ry="80" fill="url(#trav-glow-c)"/>
+              <ellipse cx="170" cy="180" rx="80" ry="70" fill="url(#trav-glow-p)"/>
+
+              <!-- Star field behind figure -->
+              <g clip-path="url(#trav-circle)" opacity="0.6">
+                <circle cx="40" cy="40" r="0.8" fill="#c8e0ff" opacity="0.7"/>
+                <circle cx="200" cy="30" r="1" fill="#c8e0ff" opacity="0.5"/>
+                <circle cx="220" cy="80" r="0.7" fill="#c8e0ff" opacity="0.6"/>
+                <circle cx="25" cy="140" r="0.9" fill="#c8e0ff" opacity="0.4"/>
+                <circle cx="235" cy="170" r="0.8" fill="#c8e0ff" opacity="0.5"/>
+                <circle cx="55" cy="210" r="1" fill="#c8e0ff" opacity="0.3"/>
+                <circle cx="190" cy="225" r="0.7" fill="#c8e0ff" opacity="0.4"/>
+                <circle cx="75" cy="60" r="0.6" fill="#00f5ff" opacity="0.6"/>
+                <circle cx="185" cy="55" r="0.8" fill="#7b2fff" opacity="0.5"/>
+              </g>
+
+              <!-- Dimensional rift lines behind figure -->
+              <g clip-path="url(#trav-circle)" opacity="0.25">
+                <line x1="0" y1="155" x2="260" y2="115" stroke="#00f5ff" stroke-width="0.4"/>
+                <line x1="0" y1="175" x2="260" y2="135" stroke="#00f5ff" stroke-width="0.3"/>
+                <line x1="0" y1="130" x2="260" y2="155" stroke="#7b2fff" stroke-width="0.3"/>
+              </g>
+
+              <!-- BODY — space suit silhouette -->
+              <!-- Torso -->
+              <rect x="93" y="168" width="74" height="72" rx="8" fill="#060f20" stroke="#1a3a5c" stroke-width="1"/>
+              <!-- Suit panels — chest detail -->
+              <rect x="105" y="175" width="22" height="18" rx="2" fill="#0a1e3a" stroke="#00f5ff" stroke-width="0.5" stroke-opacity="0.5"/>
+              <rect x="133" y="175" width="22" height="18" rx="2" fill="#0a1e3a" stroke="#7b2fff" stroke-width="0.5" stroke-opacity="0.5"/>
+              <!-- Central chest emitter -->
+              <rect x="117" y="197" width="26" height="6" rx="3" fill="#0a2840" stroke="#00f5ff" stroke-width="0.8" stroke-opacity="0.7"/>
+              <rect x="121" y="199" width="18" height="2" rx="1" fill="#00f5ff" fill-opacity="0.6"/>
+              <!-- Collar -->
+              <rect x="106" y="164" width="48" height="10" rx="4" fill="#081528" stroke="#00f5ff" stroke-width="0.5" stroke-opacity="0.3"/>
+
+              <!-- HELMET -->
+              <!-- Outer helmet shell -->
+              <ellipse cx="130" cy="138" rx="44" ry="46" fill="#060f20" stroke="#1a3a5c" stroke-width="1.5"/>
+              <!-- Helmet visor -->
+              <ellipse cx="130" cy="135" rx="34" ry="30" fill="#020a18" stroke="#00f5ff" stroke-width="0.8" stroke-opacity="0.5"/>
+              <!-- Visor interior glow — the universe reflected -->
+              <ellipse cx="130" cy="133" rx="30" ry="27" fill="#010812"/>
+              <!-- Nebula reflection inside visor -->
+              <ellipse cx="120" cy="128" rx="14" ry="10" fill="#0a1540" opacity="0.8"/>
+              <ellipse cx="138" cy="132" rx="10" ry="8" fill="#1a0540" opacity="0.6"/>
+              <!-- Stars in visor -->
+              <circle cx="112" cy="124" r="1" fill="#00f5ff" opacity="0.9"/>
+              <circle cx="125" cy="119" r="0.7" fill="#ffffff" opacity="0.7"/>
+              <circle cx="140" cy="122" r="0.8" fill="#7b2fff" opacity="0.9"/>
+              <circle cx="148" cy="130" r="0.6" fill="#ffffff" opacity="0.5"/>
+              <circle cx="118" cy="138" r="0.7" fill="#ffffff" opacity="0.4"/>
+              <circle cx="133" cy="142" r="1" fill="#00f5ff" opacity="0.5"/>
+              <circle cx="122" cy="130" r="0.5" fill="#ffffff" opacity="0.6"/>
+              <!-- Visor highlight reflection -->
+              <ellipse cx="117" cy="118" rx="8" ry="5" fill="#00f5ff" fill-opacity="0.06" transform="rotate(-20,117,118)"/>
+              <!-- Visor outer ring accent -->
+              <ellipse cx="130" cy="135" rx="34" ry="30" fill="none" stroke="#00f5ff" stroke-width="0.4" stroke-opacity="0.35"/>
+
+              <!-- Helmet side accents -->
+              <rect x="84" y="125" width="4" height="20" rx="2" fill="#0a1e3a" stroke="#00f5ff" stroke-width="0.5" stroke-opacity="0.4"/>
+              <rect x="172" y="125" width="4" height="20" rx="2" fill="#0a1e3a" stroke="#7b2fff" stroke-width="0.5" stroke-opacity="0.4"/>
+              <!-- Small LED dots on helmet sides -->
+              <circle cx="86" cy="132" r="2" fill="#00f5ff" opacity="0.8"/>
+              <circle cx="174" cy="132" r="2" fill="#ff2d7b" opacity="0.8"/>
+
+              <!-- Shoulder pads -->
+              <ellipse cx="88" cy="168" rx="14" ry="8" fill="#081528" stroke="#1a3a5c" stroke-width="1"/>
+              <ellipse cx="172" cy="168" rx="14" ry="8" fill="#081528" stroke="#1a3a5c" stroke-width="1"/>
+
+              <!-- Headphones — the origin of everything -->
+              <!-- Left ear cup -->
+              <ellipse cx="86" cy="140" rx="10" ry="13" fill="#050e1c" stroke="#00f5ff" stroke-width="1" stroke-opacity="0.6"/>
+              <ellipse cx="86" cy="140" rx="6" ry="8" fill="#020810" stroke="#00f5ff" stroke-width="0.5" stroke-opacity="0.4"/>
+              <circle cx="86" cy="140" r="2" fill="#00f5ff" opacity="0.7"/>
+              <!-- Right ear cup -->
+              <ellipse cx="174" cy="140" rx="10" ry="13" fill="#050e1c" stroke="#7b2fff" stroke-width="1" stroke-opacity="0.6"/>
+              <ellipse cx="174" cy="140" rx="6" ry="8" fill="#020810" stroke="#7b2fff" stroke-width="0.5" stroke-opacity="0.4"/>
+              <circle cx="174" cy="140" r="2" fill="#7b2fff" opacity="0.7"/>
+              <!-- Headphone band arc -->
+              <path d="M86 127 Q130 100 174 127" fill="none" stroke="#1a3a5c" stroke-width="4" stroke-linecap="round"/>
+              <path d="M86 127 Q130 100 174 127" fill="none" stroke="#00f5ff" stroke-width="0.8" stroke-opacity="0.3" stroke-linecap="round"/>
+
+              <!-- Frequency signal emanating from headphones -->
+              <g opacity="0.5">
+                <path d="M76 140 Q68 136 64 140 Q68 144 76 140" fill="none" stroke="#00f5ff" stroke-width="0.8"/>
+                <path d="M74 140 Q62 133 56 140 Q62 147 74 140" fill="none" stroke="#00f5ff" stroke-width="0.6" opacity="0.6"/>
+                <path d="M184 140 Q192 136 196 140 Q192 144 184 140" fill="none" stroke="#7b2fff" stroke-width="0.8"/>
+                <path d="M186 140 Q198 133 204 140 Q198 147 186 140" fill="none" stroke="#7b2fff" stroke-width="0.6" opacity="0.6"/>
+              </g>
+
+              <!-- Bottom of suit / legs partial -->
+              <rect x="100" y="232" width="24" height="20" rx="3" fill="#050d1a" stroke="#1a3a5c" stroke-width="0.8"/>
+              <rect x="136" y="232" width="24" height="20" rx="3" fill="#050d1a" stroke="#1a3a5c" stroke-width="0.8"/>
+
+              <!-- Outer glow ring animation hint -->
+              <circle cx="130" cy="130" r="124" fill="none" stroke="#00f5ff" stroke-width="1.5" stroke-opacity="0.12"/>
+            </svg>
+          </div>
+          <div class="floating-tag tag-1">TRAVELLER: DOC</div>
+          <div class="floating-tag tag-2">DAY: 1,847</div>
+          <div class="floating-tag tag-3">DIM: Ω-4.7.2</div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <div class="section-label reveal">03 — THE TRAVELLER'S STORY</div>
+        <h2 class="reveal reveal-delay-1" id="about-title">
+          HE DIDN'T<br><span class="text-cyan">DISAPPEAR.</span><br>HE WENT FURTHER.
+        </h2>
+        <p class="reveal reveal-delay-2">
+          His name is DOC. On an unremarkable Tuesday in a small recording studio —
+          headphones on, session running, coffee going cold — he heard it.
+          A frequency that didn't belong to any instrument in the room.
+          A tone at exactly <span class="text-cyan">9,142 MHz</span>, buried beneath his own bassline
+          like a signal hiding inside his signal.
+        </p>
+        <p class="reveal reveal-delay-3">
+          He turned it up. The walls became transparent. The floor became light.
+          And then there was no studio. There was no Tuesday.
+          There was only the frequency — and an infinite dark space beyond it,
+          filled with structures of sound and colour that had no names yet.
+        </p>
+        <p class="reveal reveal-delay-4" style="color:var(--text-dim); font-style:italic; font-family:var(--font-body)">
+          He wasn't afraid. He was already recording.
+        </p>
+
+        <div class="timeline reveal reveal-delay-5">
+          <div class="timeline-item">
+            <div class="timeline-year">DAY 001</div>
+            <div class="timeline-text">The frequency opens. DOC falls through. The headphones stay on. The session keeps recording to an empty room.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">DAY 014</div>
+            <div class="timeline-text">He finds Dimension Ω1 — the Sonic Plane. Music here is solid. He walks through his own unfinished tracks like corridors.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">DAY 089</div>
+            <div class="timeline-text">First transmission attempt. He encodes a signal at 9,142 MHz and fires it back toward the origin point. Unknown if received.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">DAY 400</div>
+            <div class="timeline-text">DOC discovers the Visual Nexus — Dimension Ω2. Every photograph he's ever taken appears here as a doorway.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">DAY 901</div>
+            <div class="timeline-text">DOC911 protocol activated. The distress system goes live — not to call for rescue, but to share what he's found.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">DAY 1,847</div>
+            <div class="timeline-text">You are reading this transmission. The signal reached you. He's still out there. Still creating. Still sending everything back.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-width story pull quote -->
+    <div class="story-pullquote reveal" style="margin-top:5rem;">
+      <div class="pullquote-line"></div>
+      <blockquote class="pullquote-text">
+        "The dimensions didn't take me. They commissioned me.<br>
+        Every universe needed someone to document it.<br>
+        I think the frequency chose me because I was already listening."
+      </blockquote>
+      <div class="pullquote-attr">— DOC &nbsp;·&nbsp; Recovered audio log, Day 612 &nbsp;·&nbsp; Dimension Ω-3</div>
+      <div class="pullquote-line"></div>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 4: DIMENSION SHOWCASE ══════ -->
+<section id="showcase" aria-labelledby="showcase-title">
+  <div class="container">
+    <div class="section-label reveal">04 — THE DIMENSIONS MAPPED</div>
+    <h2 class="section-title reveal reveal-delay-1" id="showcase-title">
+      WHAT DOC<br><span>FOUND OUT THERE</span>
+    </h2>
+
+    <div class="story-beat reveal reveal-delay-2" style="margin-bottom:3rem;">
+      <div class="story-transmission">FIELD REPORT — CARTOGRAPHY DIVISION</div>
+      <p class="story-text">
+        "I've mapped four dimensions so far. Each one is built from a different kind of human expression.
+        I think that's what dimensions are — feelings that became places.
+        I think the universe ran out of room for them, so it made more space."
+      </p>
+    </div>
+
+    <div class="showcase-grid">
+      <div class="dimension-card reveal reveal-delay-1">
+        <div class="card-energy energy-cyan"></div>
+        <div class="card-num">Ω1</div>
+        <div class="card-title">THE SONIC PLANE</div>
+        <div class="card-desc">
+          "The first one I found. Music is solid here. My unfinished basslines were walls.
+          The chorus of a song I wrote at 17 was an entire valley.
+          I walked through it for what felt like six days. It was the best six days of my life."
+        </div>
+      </div>
+      <div class="dimension-card reveal reveal-delay-2">
+        <div class="card-energy energy-plasma"></div>
+        <div class="card-num">Ω2</div>
+        <div class="card-title">THE VISUAL NEXUS</div>
+        <div class="card-desc">
+          "Every photograph I've ever taken exists here as a door. I walked through a photo
+          from 2016 and came out somewhere I'd never been — but felt like home.
+          Light behaves like water. Colour has weight. I brought a camera. Obviously."
+        </div>
+      </div>
+      <div class="dimension-card reveal reveal-delay-3">
+        <div class="card-energy energy-nova"></div>
+        <div class="card-num">Ω3</div>
+        <div class="card-title">THE QUANTUM FIELD</div>
+        <div class="card-desc">
+          "This one is dangerous. It's made of unfinished thoughts — ideas that were almost had
+          and then abandoned. The entire dimension flickers. You can almost see it.
+          Then you blink. I've lost three days here at least twice."
+        </div>
+      </div>
+      <div class="dimension-card reveal reveal-delay-4">
+        <div class="card-energy energy-quantum"></div>
+        <div class="card-num">Ω4</div>
+        <div class="card-title">THE VOID — HOME BASE</div>
+        <div class="card-desc">
+          "This is where I built the console. The Void is not empty — it's pre-everything.
+          Silence before sound. Dark before light. I set up the transmitter here because
+          the Void connects to all the others. And because it reminded me of my studio."
+        </div>
+      </div>
+    </div>
+
+    <!-- Lever controls with story labels -->
+    <div class="levers-section" aria-label="Dimensional frequency controls" role="group">
+      <div class="lever-container">
+        <div class="lever-value" id="lever-val-1">73%</div>
+        <div class="lever-track" data-lever="1" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="73" aria-label="Dimension lever 1" tabindex="0">
+          <div class="lever-fill" style="height:73%"></div>
+          <div class="lever-handle" style="bottom:73%; margin-bottom:-8px; top:auto"></div>
+        </div>
+        <div class="lever-label">Ω1 FREQ</div>
+      </div>
+      <div class="lever-container">
+        <div class="lever-value" id="lever-val-2">55%</div>
+        <div class="lever-track" data-lever="2" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55" aria-label="Dimension lever 2" tabindex="0">
+          <div class="lever-fill" style="height:55%"></div>
+          <div class="lever-handle" style="bottom:55%; margin-bottom:-8px; top:auto"></div>
+        </div>
+        <div class="lever-label">Ω2 LIGHT</div>
+      </div>
+      <div class="lever-container">
+        <div class="lever-value" id="lever-val-3">90%</div>
+        <div class="lever-track" data-lever="3" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90" aria-label="Dimension lever 3" tabindex="0">
+          <div class="lever-fill" style="height:90%"></div>
+          <div class="lever-handle" style="bottom:90%; margin-bottom:-8px; top:auto"></div>
+        </div>
+        <div class="lever-label">Ω3 FLUX</div>
+      </div>
+      <div class="lever-container">
+        <div class="lever-value" id="lever-val-4">40%</div>
+        <div class="lever-track" data-lever="4" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" aria-label="Dimension lever 4" tabindex="0">
+          <div class="lever-fill" style="height:40%"></div>
+          <div class="lever-handle" style="bottom:40%; margin-bottom:-8px; top:auto"></div>
+        </div>
+        <div class="lever-label">Ω4 VOID</div>
+      </div>
+      <div class="lever-container">
+        <div class="lever-value" id="lever-val-5">66%</div>
+        <div class="lever-track" data-lever="5" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="66" aria-label="Dimension lever 5" tabindex="0">
+          <div class="lever-fill" style="height:66%"></div>
+          <div class="lever-handle" style="bottom:66%; margin-bottom:-8px; top:auto"></div>
+        </div>
+        <div class="lever-label">SIGNAL</div>
+      </div>
+    </div>
+
+    <div class="story-beat reveal" style="margin-top:3rem; text-align:center; max-width:700px; margin-left:auto; margin-right:auto;">
+      <div class="story-transmission">OPERATIONAL NOTE</div>
+      <p class="story-text" style="text-align:center;">
+        "These levers are calibrated to each dimension's resonance frequency.
+        You can adjust them. I built this console for whoever finds it.
+        That means you. Please — don't let the Ω4 signal drop below 30%.
+        I'm not sure what happens. I haven't been brave enough to find out."
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 5: MUSIC STUDIO ══════ -->
+<section id="music" aria-labelledby="music-title">
+  <div class="container">
+    <div class="section-label reveal">05 — TRANSMISSIONS FROM Ω1</div>
+    <h2 class="section-title reveal reveal-delay-1" id="music-title">
+      THE MUSIC HE<br><span>MADE OUT THERE</span>
+    </h2>
+
+    <div class="story-beat reveal reveal-delay-2">
+      <div class="story-transmission">AUDIO LOG — DIMENSION Ω1 — SONIC PLANE</div>
+      <p class="story-text">
+        "Sound is the only language that works across all dimensions.
+        I discovered that on day 14 when I hummed a chord and watched the Sonic Plane
+        reorganize itself around the frequency. So I kept composing.
+        Every track you hear is a place I've been. A coordinate in sound.
+        If you listen carefully enough — you might feel where it came from."
+      </p>
+    </div>
+
+    <div class="music-player reveal reveal-delay-2" role="region" aria-label="Music player">
+      <div class="track-info">
+        <div class="track-title" id="current-track-title">VOID SIGNAL</div>
+        <div class="track-artist">DOC — TRANSMITTED FROM DIMENSION Ω4</div>
+        <div class="track-story" id="current-track-story">"The first thing I recorded after the crossing. I used the portal hum as a bassline. It was the only instrument I had."</div>
+      </div>
+
+      <div class="waveform" aria-hidden="true" id="waveform-bars"></div>
+
+      <div class="progress-track" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-fill" id="progress-fill">
+          <div class="progress-thumb"></div>
+        </div>
+      </div>
+      <div class="time-display">
+        <span id="time-current">1:24</span>
+        <span id="time-total">3:58</span>
+      </div>
+
+      <div class="player-controls">
+        <button class="ctrl-btn" onclick="prevTrack()" aria-label="Previous track">⏮</button>
+        <button class="ctrl-btn" onclick="toggleShuffle()" aria-label="Shuffle">⇄</button>
+        <button class="ctrl-btn ctrl-play" onclick="togglePlay()" id="play-btn" aria-label="Play/Pause">▶</button>
+        <button class="ctrl-btn" onclick="toggleRepeat()" aria-label="Repeat">↺</button>
+        <button class="ctrl-btn" onclick="nextTrack()" aria-label="Next track">⏭</button>
+        <div class="volume-wrap" role="group" aria-label="Volume">
+          <span class="volume-icon" id="volume-icon" aria-hidden="true">🔊</span>
+          <input type="range" id="volume-slider" class="volume-slider"
+                 min="0" max="100" value="80" aria-label="Master volume"
+                 oninput="setVolume(this.value)">
+        </div>
+      </div>
+
+      <div class="tracklist" role="list">
+        <div class="track-item active" role="listitem" onclick="selectTrack(this, 0)">
+          <span class="track-num">▶</span>
+          <span class="track-name">VOID SIGNAL</span>
+          <span class="track-dur">3:58</span>
+        </div>
+        <div class="track-item" role="listitem" onclick="selectTrack(this, 1)">
+          <span class="track-num">02</span>
+          <span class="track-name">WALKING THROUGH Ω1</span>
+          <span class="track-dur">4:12</span>
+        </div>
+        <div class="track-item" role="listitem" onclick="selectTrack(this, 2)">
+          <span class="track-num">03</span>
+          <span class="track-name">THE FREQUENCY (9142)</span>
+          <span class="track-dur">5:30</span>
+        </div>
+        <div class="track-item" role="listitem" onclick="selectTrack(this, 3)">
+          <span class="track-num">04</span>
+          <span class="track-name">TUESDAY (STUDIO TAKE)</span>
+          <span class="track-dur">3:44</span>
+        </div>
+        <div class="track-item" role="listitem" onclick="selectTrack(this, 4)">
+          <span class="track-num">05</span>
+          <span class="track-name">IF YOU HEAR THIS, REPLY</span>
+          <span class="track-dur">6:01</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 6: PHOTOGRAPHY PORTAL ══════ -->
+<section id="photography" aria-labelledby="photography-title">
+  <div class="container">
+    <div class="section-label reveal">06 — VISUAL EVIDENCE</div>
+    <h2 class="section-title reveal reveal-delay-1" id="photography-title">
+      PHOTOGRAPHS<br><span>FROM THE OTHER SIDE</span>
+    </h2>
+
+    <div class="story-beat reveal reveal-delay-2">
+      <div class="story-transmission">ARCHIVE NOTE — DIMENSION Ω2 — VISUAL NEXUS</div>
+      <p class="story-text">
+        "I kept my camera. Some people ask why I'd carry a camera through a dimensional rift
+        and honestly — I was in the middle of a shoot when it happened.
+        Every image here was captured between dimensions. Some from places that don't have names.
+        Some from moments that lasted hours on one side and seconds on the other.
+        These aren't edited. The light just works differently out here."
+      </p>
+    </div>
+
+    <div class="gallery-grid reveal reveal-delay-2">
+      <div class="gallery-item gb-1" onclick="openLightbox('NEBULA APPROACH', 'Day 14 — First light seen in Ω1. The music became visible here.', 'img-nebula')" role="button" tabindex="0" aria-label="View Nebula Approach">
+        <div class="gallery-item-inner" style="background:#000308;">
+          <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="Nebula Approach — Dimension Omega 1">
+            <defs>
+              <radialGradient id="neb1" cx="40%" cy="50%" r="60%"><stop offset="0%" stop-color="#0a2a50" stop-opacity="0.9"/><stop offset="100%" stop-color="#000308" stop-opacity="1"/></radialGradient>
+              <radialGradient id="neb2" cx="75%" cy="35%" r="45%"><stop offset="0%" stop-color="#1a0840" stop-opacity="0.8"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+              <radialGradient id="neb3" cx="55%" cy="60%" r="40%"><stop offset="0%" stop-color="#002040" stop-opacity="0.6"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#000308"/>
+            <rect width="400" height="300" fill="url(#neb1)"/>
+            <rect width="400" height="300" fill="url(#neb2)"/>
+            <rect width="400" height="300" fill="url(#neb3)"/>
+            <!-- Stars -->
+            <circle cx="20" cy="15" r="0.7" fill="#c8e0ff" opacity="0.8"/><circle cx="55" cy="40" r="0.5" fill="#fff" opacity="0.6"/><circle cx="90" cy="12" r="0.9" fill="#c8e0ff" opacity="0.7"/><circle cx="130" cy="28" r="0.6" fill="#fff" opacity="0.5"/><circle cx="180" cy="8" r="0.7" fill="#7b2fff" opacity="0.8"/><circle cx="220" cy="35" r="0.5" fill="#fff" opacity="0.6"/><circle cx="270" cy="18" r="0.8" fill="#00f5ff" opacity="0.7"/><circle cx="310" cy="42" r="0.6" fill="#fff" opacity="0.5"/><circle cx="360" cy="10" r="0.7" fill="#c8e0ff" opacity="0.6"/><circle cx="390" cy="55" r="0.5" fill="#fff" opacity="0.4"/><circle cx="45" cy="80" r="0.6" fill="#fff" opacity="0.5"/><circle cx="100" cy="65" r="1" fill="#c8e0ff" opacity="0.6"/><circle cx="155" cy="90" r="0.7" fill="#fff" opacity="0.4"/><circle cx="200" cy="75" r="0.5" fill="#00f5ff" opacity="0.7"/><circle cx="245" cy="60" r="0.8" fill="#fff" opacity="0.5"/><circle cx="295" cy="85" r="0.6" fill="#c8e0ff" opacity="0.6"/><circle cx="340" cy="70" r="0.5" fill="#fff" opacity="0.4"/><circle cx="385" cy="90" r="0.7" fill="#7b2fff" opacity="0.5"/>
+            <!-- Nebula cloud forms -->
+            <ellipse cx="160" cy="145" rx="130" ry="70" fill="#0a1e40" opacity="0.5"/>
+            <ellipse cx="200" cy="155" rx="90" ry="50" fill="#060e28" opacity="0.7"/>
+            <ellipse cx="130" cy="160" rx="70" ry="40" fill="#0d1a3a" opacity="0.4"/>
+            <ellipse cx="280" cy="130" rx="100" ry="55" fill="#0a0820" opacity="0.5"/>
+            <ellipse cx="310" cy="150" rx="60" ry="35" fill="#12063a" opacity="0.6"/>
+            <!-- Glowing nebula core -->
+            <ellipse cx="195" cy="148" rx="55" ry="30" fill="#001a40" opacity="0.8"/>
+            <ellipse cx="195" cy="148" rx="30" ry="16" fill="#002850" opacity="0.7"/>
+            <ellipse cx="195" cy="148" rx="14" ry="7" fill="#00a0cc" opacity="0.25"/>
+            <!-- Sound wave arcs — music visible in Ω1 -->
+            <path d="M80 148 Q130 120 195 148 Q260 176 310 148" fill="none" stroke="#00f5ff" stroke-width="0.8" opacity="0.35"/>
+            <path d="M70 158 Q130 126 195 158 Q260 190 325 158" fill="none" stroke="#00f5ff" stroke-width="0.5" opacity="0.2"/>
+            <path d="M90 138 Q130 113 195 138 Q260 163 305 138" fill="none" stroke="#00f5ff" stroke-width="0.5" opacity="0.2"/>
+            <!-- Bright stars near core -->
+            <circle cx="195" cy="148" r="1.5" fill="#00f5ff" opacity="0.9"/><circle cx="168" cy="138" r="1" fill="#fff" opacity="0.7"/><circle cx="222" cy="142" r="0.8" fill="#7b2fff" opacity="0.8"/><circle cx="185" cy="162" r="0.9" fill="#00f5ff" opacity="0.6"/>
+            <!-- Distant planet silhouette -->
+            <circle cx="330" cy="200" r="45" fill="#040c1e"/><circle cx="330" cy="200" r="44" fill="none" stroke="#0a2040" stroke-width="2"/><ellipse cx="330" cy="200" rx="65" ry="10" fill="none" stroke="#1a3a6a" stroke-width="1.5" opacity="0.5"/>
+            <!-- Planet surface lines -->
+            <ellipse cx="330" cy="188" rx="30" ry="8" fill="#050f22" opacity="0.6"/><ellipse cx="335" cy="205" rx="25" ry="5" fill="#050f22" opacity="0.5"/>
+            <!-- Foreground particles -->
+            <circle cx="50" cy="250" r="1.2" fill="#00f5ff" opacity="0.6"/><circle cx="120" cy="265" r="0.8" fill="#7b2fff" opacity="0.5"/><circle cx="80" cy="240" r="0.6" fill="#fff" opacity="0.4"/><circle cx="350" cy="255" r="1" fill="#00f5ff" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">NEBULA APPROACH</div>
+          <div class="gallery-overlay-sub">Day 14 — Dimension Ω1</div>
+          <div class="gallery-expand">+</div>
+        </div>
+      </div>
+      <div class="gallery-item gb-2" onclick="openLightbox('THE PORTAL MOUTH', 'Day 007 — The opening itself. I turned around to photograph it before it closed.', 'img-portal')" role="button" tabindex="0" aria-label="View The Portal Mouth">
+        <div class="gallery-item-inner" style="background:#000308;">
+          <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="The Portal Mouth — Day 007">
+            <defs>
+              <radialGradient id="port-core" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#7b2fff" stop-opacity="0.9"/><stop offset="40%" stop-color="#3a0fa0" stop-opacity="0.6"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+              <radialGradient id="port-out" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#00f5ff" stop-opacity="0.08"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#000308"/>
+            <rect width="400" height="300" fill="url(#port-out)"/>
+            <!-- Background grid — studio floor -->
+            <g opacity="0.08" stroke="#00f5ff" stroke-width="0.5">
+              <line x1="0" y1="220" x2="400" y2="220"/><line x1="0" y1="240" x2="400" y2="255"/><line x1="0" y1="260" x2="400" y2="285"/><line x1="0" y1="280" x2="400" y2="300"/>
+              <line x1="200" y1="150" x2="0" y2="300"/><line x1="200" y1="150" x2="400" y2="300"/><line x1="200" y1="150" x2="100" y2="300"/><line x1="200" y1="150" x2="300" y2="300"/>
+            </g>
+            <!-- Portal rings — outermost to innermost -->
+            <circle cx="200" cy="148" r="118" fill="none" stroke="#00f5ff" stroke-width="0.4" opacity="0.2"/>
+            <circle cx="200" cy="148" r="108" fill="none" stroke="#00f5ff" stroke-width="0.6" opacity="0.25"/>
+            <circle cx="200" cy="148" r="96" fill="none" stroke="#7b2fff" stroke-width="0.8" opacity="0.35"/>
+            <circle cx="200" cy="148" r="82" fill="none" stroke="#00f5ff" stroke-width="1" opacity="0.4"/>
+            <circle cx="200" cy="148" r="68" fill="none" stroke="#7b2fff" stroke-width="1.2" opacity="0.5"/>
+            <circle cx="200" cy="148" r="54" fill="none" stroke="#00f5ff" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="200" cy="148" r="40" fill="none" stroke="#a060ff" stroke-width="2" opacity="0.7"/>
+            <circle cx="200" cy="148" r="28" fill="none" stroke="#c090ff" stroke-width="2.5" opacity="0.8"/>
+            <!-- Portal interior -->
+            <circle cx="200" cy="148" r="26" fill="url(#port-core)"/>
+            <circle cx="200" cy="148" r="18" fill="#0a0020" opacity="0.9"/>
+            <circle cx="200" cy="148" r="10" fill="#7b2fff" opacity="0.4"/>
+            <circle cx="200" cy="148" r="5" fill="#c090ff" opacity="0.6"/>
+            <circle cx="200" cy="148" r="2" fill="#ffffff" opacity="0.9"/>
+            <!-- Radial energy spokes -->
+            <g opacity="0.3" stroke="#7b2fff" stroke-width="0.5">
+              <line x1="200" y1="148" x2="200" y2="20"/><line x1="200" y1="148" x2="200" y2="276"/>
+              <line x1="200" y1="148" x2="72" y2="148"/><line x1="200" y1="148" x2="328" y2="148"/>
+              <line x1="200" y1="148" x2="109" y2="57"/><line x1="200" y1="148" x2="291" y2="239"/>
+              <line x1="200" y1="148" x2="291" y2="57"/><line x1="200" y1="148" x2="109" y2="239"/>
+            </g>
+            <!-- Bright radial spokes -->
+            <g opacity="0.15" stroke="#00f5ff" stroke-width="0.3">
+              <line x1="200" y1="148" x2="155" y2="30"/><line x1="200" y1="148" x2="245" y2="266"/>
+              <line x1="200" y1="148" x2="318" y2="103"/><line x1="200" y1="148" x2="82" y2="193"/>
+              <line x1="200" y1="148" x2="318" y2="193"/><line x1="200" y1="148" x2="82" y2="103"/>
+            </g>
+            <!-- Distortion halos around portal -->
+            <ellipse cx="200" cy="148" rx="70" ry="68" fill="none" stroke="#00f5ff" stroke-width="0.4" opacity="0.2"/>
+            <ellipse cx="200" cy="148" rx="55" ry="52" fill="none" stroke="#00f5ff" stroke-width="0.3" opacity="0.15"/>
+            <!-- Stars background -->
+            <circle cx="30" cy="30" r="0.8" fill="#fff" opacity="0.5"/><circle cx="370" cy="25" r="0.7" fill="#fff" opacity="0.4"/><circle cx="15" cy="180" r="0.6" fill="#c8e0ff" opacity="0.5"/><circle cx="385" cy="200" r="0.7" fill="#c8e0ff" opacity="0.4"/><circle cx="60" cy="280" r="0.5" fill="#fff" opacity="0.3"/><circle cx="340" cy="270" r="0.6" fill="#fff" opacity="0.4"/>
+            <!-- Studio silhouette at bottom — keyboard, desk edge -->
+            <rect x="0" y="265" width="400" height="35" fill="#010510" opacity="0.9"/>
+            <rect x="60" y="258" width="280" height="12" rx="2" fill="#060f20" opacity="0.9"/>
+            <!-- Keys on keyboard -->
+            <g fill="#0a1830" opacity="0.8">
+              <rect x="70" y="261" width="12" height="7" rx="1"/><rect x="86" y="261" width="12" height="7" rx="1"/><rect x="102" y="261" width="12" height="7" rx="1"/><rect x="118" y="261" width="12" height="7" rx="1"/><rect x="134" y="261" width="12" height="7" rx="1"/><rect x="150" y="261" width="12" height="7" rx="1"/><rect x="166" y="261" width="22" height="7" rx="1"/><rect x="200" y="261" width="45" height="7" rx="1"/><rect x="249" y="261" width="12" height="7" rx="1"/><rect x="265" y="261" width="12" height="7" rx="1"/><rect x="281" y="261" width="12" height="7" rx="1"/><rect x="297" y="261" width="12" height="7" rx="1"/>
+            </g>
+            <!-- Headphones on desk -->
+            <path d="M158 258 Q175 240 200 238 Q225 240 242 258" fill="none" stroke="#0a2040" stroke-width="3"/>
+            <ellipse cx="158" cy="259" rx="5" ry="7" fill="#060f20" stroke="#1a3a6a" stroke-width="0.8"/>
+            <ellipse cx="242" cy="259" rx="5" ry="7" fill="#060f20" stroke="#7b2fff" stroke-width="0.8"/>
+            <!-- Screen/interface above desk -->
+            <rect x="130" y="230" width="140" height="28" rx="2" fill="#050d1a" opacity="0.8"/>
+            <rect x="185" y="233" width="30" height="4" rx="1" fill="#00f5ff" opacity="0.15"/>
+          </svg>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">THE PORTAL MOUTH</div>
+          <div class="gallery-overlay-sub">Day 007 — Origin Point</div>
+          <div class="gallery-expand">+</div>
+        </div>
+      </div>
+      <div class="gallery-item gb-3" onclick="openLightbox('QUANTUM WEATHER', 'Day 312 — Storm system in Ω3. Made of half-formed ideas. Dangerous but beautiful.', 'img-quantum')" role="button" tabindex="0" aria-label="View Quantum Weather">
+        <div class="gallery-item-inner" style="background:#000308;">
+          <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="Quantum Weather — Dimension Omega 3">
+            <defs>
+              <radialGradient id="qw-center" cx="50%" cy="45%" r="50%"><stop offset="0%" stop-color="#ff2d7b" stop-opacity="0.15"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#000308"/>
+            <rect width="400" height="300" fill="url(#qw-center)"/>
+            <!-- Dark storm clouds made of geometric fragments -->
+            <polygon points="60,80 110,50 160,75 140,110 80,105" fill="#0a0818" stroke="#ff2d7b" stroke-width="0.4" opacity="0.7"/>
+            <polygon points="150,55 220,30 270,60 250,95 170,90" fill="#0d0820" stroke="#7b2fff" stroke-width="0.4" opacity="0.7"/>
+            <polygon points="240,45 310,25 355,60 330,100 255,90" fill="#0a0818" stroke="#ff2d7b" stroke-width="0.3" opacity="0.6"/>
+            <polygon points="20,100 75,75 120,100 100,135 35,130" fill="#080614" stroke="#7b2fff" stroke-width="0.3" opacity="0.6"/>
+            <polygon points="280,80 345,55 390,90 370,125 300,120" fill="#0d0820" stroke="#ff2d7b" stroke-width="0.4" opacity="0.7"/>
+            <!-- Second layer storm -->
+            <polygon points="40,130 100,108 145,135 120,168 55,162" fill="#090615" stroke="#ff2d7b" stroke-width="0.5" opacity="0.5"/>
+            <polygon points="170,110 240,90 280,120 258,155 185,148" fill="#0a0818" stroke="#7b2fff" stroke-width="0.5" opacity="0.6"/>
+            <polygon points="295,115 360,95 395,130 370,165 305,158" fill="#090615" stroke="#ff2d7b" stroke-width="0.4" opacity="0.5"/>
+            <!-- Lightning bolts — quantum discharge -->
+            <polyline points="130,50 118,90 128,90 112,135 125,135 105,185" fill="none" stroke="#ff2d7b" stroke-width="1.5" opacity="0.8"/>
+            <polyline points="200,30 192,65 200,65 188,105 198,105 182,155" fill="none" stroke="#7b2fff" stroke-width="1.2" opacity="0.7"/>
+            <polyline points="285,45 275,80 283,80 268,125 280,125 262,175" fill="none" stroke="#ff2d7b" stroke-width="1" opacity="0.6"/>
+            <!-- Small lightning sparks -->
+            <line x1="130" y1="50" x2="145" y2="58" stroke="#ff2d7b" stroke-width="0.6" opacity="0.5"/>
+            <line x1="112" y1="135" x2="100" y2="128" stroke="#ff2d7b" stroke-width="0.6" opacity="0.5"/>
+            <line x1="192" y1="65" x2="180" y2="58" stroke="#7b2fff" stroke-width="0.6" opacity="0.5"/>
+            <!-- Energy fragments floating -->
+            <rect x="50" y="180" width="8" height="8" rx="1" fill="#ff2d7b" opacity="0.3" transform="rotate(25,54,184)"/>
+            <rect x="180" y="200" width="10" height="10" rx="1" fill="#7b2fff" opacity="0.25" transform="rotate(-15,185,205)"/>
+            <rect x="320" y="190" width="7" height="7" rx="1" fill="#ff2d7b" opacity="0.3" transform="rotate(40,323,193)"/>
+            <rect x="90" y="220" width="12" height="5" rx="1" fill="#7b2fff" opacity="0.2" transform="rotate(10,96,222)"/>
+            <rect x="250" y="215" width="9" height="9" rx="1" fill="#ff2d7b" opacity="0.25" transform="rotate(-30,254,219)"/>
+            <!-- Ground plane with electric discharge -->
+            <rect x="0" y="240" width="400" height="60" fill="#020610" opacity="0.95"/>
+            <line x1="0" y1="240" x2="400" y2="240" stroke="#ff2d7b" stroke-width="0.5" opacity="0.4"/>
+            <!-- Ground impact sparks -->
+            <line x1="110" y1="240" x2="105" y2="230" stroke="#ff2d7b" stroke-width="1" opacity="0.7"/>
+            <line x1="185" y1="240" x2="182" y2="228" stroke="#7b2fff" stroke-width="1" opacity="0.6"/>
+            <line x1="262" y1="240" x2="258" y2="232" stroke="#ff2d7b" stroke-width="0.8" opacity="0.6"/>
+            <!-- Stars peeking through -->
+            <circle cx="25" cy="25" r="0.7" fill="#fff" opacity="0.4"/><circle cx="370" cy="20" r="0.6" fill="#fff" opacity="0.3"/><circle cx="380" cy="220" r="0.8" fill="#ff2d7b" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">QUANTUM WEATHER</div>
+          <div class="gallery-overlay-sub">Day 312 — Dimension Ω3</div>
+          <div class="gallery-expand">+</div>
+        </div>
+      </div>
+
+      <div class="gallery-item gb-4" onclick="openLightbox('THE VOID AT REST', 'Day 901 — Home base. The Void between sessions. This is where DOC911 was born.', 'img-void')" role="button" tabindex="0" aria-label="View The Void At Rest">
+        <div class="gallery-item-inner" style="background:#000308;">
+          <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="The Void At Rest — Dimension Omega 4">
+            <defs>
+              <radialGradient id="void-glow" cx="50%" cy="50%" r="45%"><stop offset="0%" stop-color="#00f5ff" stop-opacity="0.06"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#000308"/>
+            <!-- Extremely subtle background gradient -->
+            <rect width="400" height="300" fill="url(#void-glow)"/>
+            <!-- Grid of distant stars — very sparse, very dim -->
+            <circle cx="18" cy="22" r="0.5" fill="#c8e0ff" opacity="0.3"/><circle cx="65" cy="8" r="0.4" fill="#fff" opacity="0.2"/><circle cx="140" cy="15" r="0.6" fill="#c8e0ff" opacity="0.25"/><circle cx="220" cy="5" r="0.4" fill="#fff" opacity="0.2"/><circle cx="300" cy="18" r="0.5" fill="#c8e0ff" opacity="0.3"/><circle cx="375" cy="10" r="0.4" fill="#fff" opacity="0.2"/><circle cx="390" cy="45" r="0.5" fill="#c8e0ff" opacity="0.2"/><circle cx="10" cy="90" r="0.4" fill="#fff" opacity="0.15"/><circle cx="395" cy="130" r="0.5" fill="#c8e0ff" opacity="0.2"/><circle cx="5" cy="200" r="0.4" fill="#fff" opacity="0.15"/><circle cx="392" cy="230" r="0.5" fill="#c8e0ff" opacity="0.2"/>
+            <!-- The console — DOC's control panel in the Void -->
+            <!-- Back wall panel -->
+            <rect x="60" y="60" width="280" height="130" rx="2" fill="#030912" stroke="#0a2040" stroke-width="1"/>
+            <!-- Panel top glow strip -->
+            <rect x="60" y="60" width="280" height="2" fill="#00f5ff" opacity="0.3"/>
+            <!-- Screen displays on panel -->
+            <rect x="75" y="72" width="75" height="50" rx="1" fill="#020810" stroke="#1a3a6a" stroke-width="0.5"/>
+            <rect x="77" y="74" width="71" height="46" rx="1" fill="#010610"/>
+            <!-- Screen content — waveform -->
+            <polyline points="79,97 84,90 89,100 94,88 99,98 104,92 109,102 114,89 119,99 124,91 129,101 134,95 144,97" fill="none" stroke="#00f5ff" stroke-width="0.8" opacity="0.7"/>
+            <rect x="165" y="72" width="110" height="50" rx="1" fill="#020810" stroke="#1a3a6a" stroke-width="0.5"/>
+            <rect x="167" y="74" width="106" height="46" rx="1" fill="#010610"/>
+            <!-- Screen content — dimensional coordinates -->
+            <text x="175" y="90" font-family="'Courier New',monospace" font-size="6" fill="#00f5ff" opacity="0.7">AXIS-X: +04.77</text>
+            <text x="175" y="100" font-family="'Courier New',monospace" font-size="6" fill="#00f5ff" opacity="0.6">AXIS-Y: -91.20</text>
+            <text x="175" y="110" font-family="'Courier New',monospace" font-size="6" fill="#7b2fff" opacity="0.7">SIGNAL: 9142MHz</text>
+            <text x="175" y="120" font-family="'Courier New',monospace" font-size="6" fill="#00ff88" opacity="0.8">STAT: TRANSMIT</text>
+            <rect x="290" y="72" width="38" height="50" rx="1" fill="#020810" stroke="#1a3a6a" stroke-width="0.5"/>
+            <!-- Radar mini -->
+            <circle cx="309" cy="97" r="18" fill="#010610" stroke="#00f5ff" stroke-width="0.4" opacity="0.5"/>
+            <line x1="291" y1="97" x2="327" y2="97" stroke="#00f5ff" stroke-width="0.3" opacity="0.3"/><line x1="309" y1="79" x2="309" y2="115" stroke="#00f5ff" stroke-width="0.3" opacity="0.3"/>
+            <circle cx="315" cy="88" r="2" fill="#00ff88" opacity="0.8"/>
+            <circle cx="302" cy="104" r="1.5" fill="#00f5ff" opacity="0.6"/>
+            <!-- Control knobs row -->
+            <g fill="#060f20" stroke="#1a3a6a" stroke-width="0.5">
+              <circle cx="85" cy="140" r="7"/><circle cx="105" cy="140" r="7"/><circle cx="125" cy="140" r="7"/><circle cx="155" cy="140" r="7"/><circle cx="175" cy="140" r="7"/>
+            </g>
+            <!-- Knob indicators -->
+            <line x1="85" y1="133" x2="85" y2="137" stroke="#00f5ff" stroke-width="0.8" opacity="0.7"/><line x1="105" y1="133" x2="107" y2="136" stroke="#7b2fff" stroke-width="0.8" opacity="0.7"/><line x1="125" y1="133" x2="125" y2="137" stroke="#00f5ff" stroke-width="0.8" opacity="0.7"/><line x1="155" y1="133" x2="153" y2="137" stroke="#ff2d7b" stroke-width="0.8" opacity="0.7"/><line x1="175" y1="133" x2="175" y2="137" stroke="#00f5ff" stroke-width="0.8" opacity="0.7"/>
+            <!-- Slider levers -->
+            <rect x="210" y="125" width="3" height="40" rx="1" fill="#0a1a30"/><rect x="224" y="125" width="3" height="40" rx="1" fill="#0a1a30"/><rect x="238" y="125" width="3" height="40" rx="1" fill="#0a1a30"/><rect x="252" y="125" width="3" height="40" rx="1" fill="#0a1a30"/><rect x="266" y="125" width="3" height="40" rx="1" fill="#0a1a30"/>
+            <rect x="208" y="133" width="7" height="5" rx="1" fill="#00f5ff" opacity="0.6"/><rect x="222" y="140" width="7" height="5" rx="1" fill="#7b2fff" opacity="0.6"/><rect x="236" y="128" width="7" height="5" rx="1" fill="#00f5ff" opacity="0.6"/><rect x="250" y="148" width="7" height="5" rx="1" fill="#ff2d7b" opacity="0.6"/><rect x="264" y="136" width="7" height="5" rx="1" fill="#00f5ff" opacity="0.6"/>
+            <!-- Button array -->
+            <g opacity="0.8">
+              <rect x="295" y="128" width="12" height="8" rx="1" fill="#00f5ff" opacity="0.25"/><rect x="312" y="128" width="12" height="8" rx="1" fill="#7b2fff" opacity="0.3"/><rect x="295" y="140" width="12" height="8" rx="1" fill="#ff2d7b" opacity="0.2"/><rect x="312" y="140" width="12" height="8" rx="1" fill="#00f5ff" opacity="0.2"/><rect x="295" y="152" width="29" height="8" rx="1" fill="#00f5ff" opacity="0.15" stroke="#00f5ff" stroke-width="0.5"/>
+            </g>
+            <!-- Console desk surface -->
+            <rect x="45" y="188" width="310" height="20" rx="2" fill="#040c1e" stroke="#0a2040" stroke-width="0.8"/>
+            <!-- Chair / traveller silhouette hint -->
+            <ellipse cx="200" cy="250" rx="30" ry="8" fill="#030810"/>
+            <rect x="188" y="205" width="24" height="48" rx="4" fill="#030810"/>
+            <rect x="182" y="215" width="36" height="30" rx="3" fill="#040c1a"/>
+            <!-- The Void horizon -->
+            <rect x="0" y="270" width="400" height="30" fill="#000205"/>
+            <line x1="0" y1="270" x2="400" y2="270" stroke="#00f5ff" stroke-width="0.3" opacity="0.2"/>
+          </svg>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">THE VOID AT REST</div>
+          <div class="gallery-overlay-sub">Day 901 — Dimension Ω4</div>
+          <div class="gallery-expand">+</div>
+        </div>
+      </div>
+
+      <div class="gallery-item gb-5" onclick="openLightbox('SIGNAL STORM', 'Day 1,203 — The night a hundred transmissions collided in one place. I nearly lost the console.', 'img-storm')" role="button" tabindex="0" aria-label="View Signal Storm">
+        <div class="gallery-item-inner" style="background:#000308;">
+          <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="Signal Storm — Day 1203">
+            <defs>
+              <radialGradient id="storm-c" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00f5ff" stop-opacity="0.12"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#000308"/>
+            <rect width="400" height="300" fill="url(#storm-c)"/>
+            <!-- Signal wave interference pattern — many overlapping sine waves -->
+            <g opacity="0.5" fill="none">
+              <path d="M0,150 Q50,100 100,150 Q150,200 200,150 Q250,100 300,150 Q350,200 400,150" stroke="#00f5ff" stroke-width="0.6"/>
+              <path d="M0,150 Q50,110 100,150 Q150,190 200,150 Q250,110 300,150 Q350,190 400,150" stroke="#00f5ff" stroke-width="0.5" opacity="0.7"/>
+              <path d="M0,130 Q50,80 100,130 Q150,180 200,130 Q250,80 300,130 Q350,180 400,130" stroke="#7b2fff" stroke-width="0.6"/>
+              <path d="M0,170 Q50,120 100,170 Q150,220 200,170 Q250,120 300,170 Q350,220 400,170" stroke="#7b2fff" stroke-width="0.5"/>
+              <path d="M0,140 Q33,90 66,140 Q99,190 132,140 Q165,90 198,140 Q231,190 264,140 Q297,90 330,140 Q363,190 400,140" stroke="#ff2d7b" stroke-width="0.5"/>
+              <path d="M0,160 Q25,110 50,160 Q75,210 100,160 Q125,110 150,160 Q175,210 200,160 Q225,110 250,160 Q275,210 300,160 Q325,110 350,160 Q375,210 400,160" stroke="#ff2d7b" stroke-width="0.4"/>
+              <path d="M0,150 Q20,120 40,150 Q60,180 80,150 Q100,120 120,150 Q140,180 160,150 Q180,120 200,150 Q220,180 240,150 Q260,120 280,150 Q300,180 320,150 Q340,120 360,150 Q380,180 400,150" stroke="#00f5ff" stroke-width="0.4" opacity="0.6"/>
+            </g>
+            <!-- Collision nodes — bright intersection points -->
+            <circle cx="100" cy="150" r="4" fill="#00f5ff" opacity="0.8"/><circle cx="200" cy="150" r="5" fill="#fff" opacity="0.9"/><circle cx="300" cy="150" r="4" fill="#00f5ff" opacity="0.8"/>
+            <circle cx="50" cy="128" r="3" fill="#7b2fff" opacity="0.7"/><circle cx="150" cy="180" r="3" fill="#7b2fff" opacity="0.7"/><circle cx="250" cy="118" r="3" fill="#ff2d7b" opacity="0.7"/><circle cx="350" cy="182" r="3" fill="#ff2d7b" opacity="0.7"/>
+            <!-- Burst rings at main collision -->
+            <circle cx="200" cy="150" r="20" fill="none" stroke="#00f5ff" stroke-width="0.8" opacity="0.4"/><circle cx="200" cy="150" r="35" fill="none" stroke="#00f5ff" stroke-width="0.5" opacity="0.25"/><circle cx="200" cy="150" r="55" fill="none" stroke="#7b2fff" stroke-width="0.4" opacity="0.2"/>
+            <!-- Floating frequency numbers -->
+            <text x="30" y="60" font-family="'Courier New',monospace" font-size="7" fill="#00f5ff" opacity="0.4">9142 MHz</text>
+            <text x="280" y="50" font-family="'Courier New',monospace" font-size="6" fill="#7b2fff" opacity="0.4">Ω-4.7.2</text>
+            <text x="160" y="40" font-family="'Courier New',monospace" font-size="5" fill="#ff2d7b" opacity="0.3">COLLISION</text>
+            <text x="20" y="270" font-family="'Courier New',monospace" font-size="5" fill="#00f5ff" opacity="0.3">DAY 1203</text>
+            <text x="310" y="280" font-family="'Courier New',monospace" font-size="5" fill="#00f5ff" opacity="0.3">SIGNAL OVERLAP</text>
+            <!-- Vertical transmission lines -->
+            <line x1="80" y1="0" x2="80" y2="300" stroke="#00f5ff" stroke-width="0.3" opacity="0.08"/>
+            <line x1="160" y1="0" x2="160" y2="300" stroke="#7b2fff" stroke-width="0.3" opacity="0.08"/>
+            <line x1="240" y1="0" x2="240" y2="300" stroke="#7b2fff" stroke-width="0.3" opacity="0.08"/>
+            <line x1="320" y1="0" x2="320" y2="300" stroke="#00f5ff" stroke-width="0.3" opacity="0.08"/>
+            <!-- Stars -->
+            <circle cx="15" cy="20" r="0.6" fill="#fff" opacity="0.4"/><circle cx="380" cy="30" r="0.5" fill="#fff" opacity="0.3"/><circle cx="200" cy="10" r="0.7" fill="#00f5ff" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">SIGNAL STORM</div>
+          <div class="gallery-overlay-sub">Day 1,203 — Between Ω3 and Ω4</div>
+          <div class="gallery-expand">+</div>
+        </div>
+      </div>
+
+      <div class="gallery-item gb-6" onclick="openLightbox('DARK MATTER CROSSING', 'Day 1,600 — The passage between Ω4 and whatever comes after. I stopped here. Something felt like a warning.', 'img-dark')" role="button" tabindex="0" aria-label="View Dark Matter Crossing">
+        <div class="gallery-item-inner" style="background:#000102;">
+          <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="Dark Matter Crossing — Day 1600">
+            <defs>
+              <radialGradient id="dm-void" cx="50%" cy="50%" r="40%"><stop offset="0%" stop-color="#050510" stop-opacity="1"/><stop offset="100%" stop-color="#000102" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#000102"/>
+            <rect width="400" height="300" fill="url(#dm-void)"/>
+            <!-- Dark matter filaments — vast web structures -->
+            <g fill="none" opacity="0.35">
+              <path d="M0,0 Q80,60 200,150 Q280,210 400,300" stroke="#00f5ff" stroke-width="0.4"/>
+              <path d="M400,0 Q320,60 200,150 Q120,210 0,300" stroke="#00f5ff" stroke-width="0.4"/>
+              <path d="M0,150 Q100,100 200,150 Q300,200 400,150" stroke="#7b2fff" stroke-width="0.3"/>
+              <path d="M0,80 Q120,140 200,150 Q280,160 400,80" stroke="#7b2fff" stroke-width="0.25"/>
+              <path d="M0,220 Q100,180 200,150 Q300,120 400,220" stroke="#00f5ff" stroke-width="0.25"/>
+              <path d="M100,0 Q150,75 200,150 Q250,225 300,300" stroke="#7b2fff" stroke-width="0.3"/>
+              <path d="M300,0 Q250,75 200,150 Q150,225 100,300" stroke="#7b2fff" stroke-width="0.3"/>
+            </g>
+            <!-- Very faint distant galaxies -->
+            <ellipse cx="60" cy="45" rx="18" ry="7" fill="#050518" opacity="0.7" transform="rotate(-20,60,45)"/>
+            <ellipse cx="60" cy="45" rx="10" ry="3" fill="#0a0a28" opacity="0.5" transform="rotate(-20,60,45)"/>
+            <ellipse cx="340" cy="55" rx="15" ry="6" fill="#050518" opacity="0.7" transform="rotate(15,340,55)"/>
+            <ellipse cx="80" cy="240" rx="20" ry="8" fill="#050518" opacity="0.6" transform="rotate(10,80,240)"/>
+            <ellipse cx="330" cy="250" rx="12" ry="5" fill="#050518" opacity="0.6" transform="rotate(-10,330,250)"/>
+            <!-- The threshold — a single razor-thin boundary line -->
+            <line x1="0" y1="148" x2="400" y2="152" stroke="#00f5ff" stroke-width="0.5" opacity="0.4"/>
+            <line x1="0" y1="149" x2="400" y2="151" stroke="#fff" stroke-width="0.2" opacity="0.3"/>
+            <!-- Warning symbols along the threshold -->
+            <g fill="none" stroke="#ff2d7b" stroke-width="0.5" opacity="0.6">
+              <line x1="78" y1="143" x2="78" y2="157"/><line x1="71" y1="150" x2="85" y2="150"/>
+              <line x1="198" y1="143" x2="198" y2="157"/><line x1="191" y1="150" x2="205" y2="150"/>
+              <line x1="318" y1="143" x2="318" y2="157"/><line x1="311" y1="150" x2="325" y2="150"/>
+            </g>
+            <!-- Sparse stars — only on one side (above the threshold) -->
+            <circle cx="25" cy="30" r="0.5" fill="#fff" opacity="0.3"/><circle cx="90" cy="20" r="0.6" fill="#c8e0ff" opacity="0.25"/><circle cx="175" cy="35" r="0.5" fill="#fff" opacity="0.2"/><circle cx="250" cy="18" r="0.4" fill="#7b2fff" opacity="0.4"/><circle cx="360" cy="40" r="0.5" fill="#fff" opacity="0.3"/>
+            <!-- Below threshold — true void, only very dim hints -->
+            <circle cx="130" cy="220" r="0.4" fill="#00f5ff" opacity="0.15"/><circle cx="270" cy="235" r="0.3" fill="#00f5ff" opacity="0.1"/>
+            <!-- Traveller's coordinates burned into the darkness -->
+            <text x="155" y="138" font-family="'Courier New',monospace" font-size="6" fill="#00f5ff" opacity="0.35">Ω-4.7.2</text>
+            <text x="152" y="165" font-family="'Courier New',monospace" font-size="6" fill="#ff2d7b" opacity="0.3">BEYOND: UNKNOWN</text>
+            <!-- Central point of the crossing -->
+            <circle cx="200" cy="150" r="2" fill="#00f5ff" opacity="0.5"/>
+            <circle cx="200" cy="150" r="8" fill="none" stroke="#00f5ff" stroke-width="0.4" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">DARK MATTER CROSSING</div>
+          <div class="gallery-overlay-sub">Day 1,600 — Classified</div>
+          <div class="gallery-expand">+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- NFT Purchase Modal -->
+<div id="nft-modal" style="display:none; position:fixed; inset:0; z-index:9600; background:rgba(0,3,8,0.95); backdrop-filter:blur(20px); align-items:center; justify-content:center;" onclick="if(event.target===this){this.style.display='none';document.body.style.overflow='';}">
+  <div style="max-width:450px; width:90%; background:var(--panel); border:1px solid var(--border-mid); padding:2.5rem; text-align:center; position:relative;">
+    <button onclick="document.getElementById('nft-modal').style.display='none'; document.body.style.overflow=''" aria-label="Close modal"
+      style="position:absolute; top:1rem; right:1rem; background:none; border:1px solid var(--border-mid); color:var(--text-dim); font-size:1rem; padding:0.3rem 0.6rem; cursor:pointer;">✕</button>
+    <div style="font-size:2.5rem; margin-bottom:1rem;" id="nft-modal-icon">◈</div>
+    <h3 id="nft-modal-title" style="font-family:var(--font-display); font-size:1.1rem; letter-spacing:0.15em; color:var(--text-prime); margin-bottom:0.5rem;"></h3>
+    <div id="nft-modal-edition" style="font-size:0.6rem; color:var(--text-dim); letter-spacing:0.2em; margin-bottom:1.5rem; text-transform:uppercase;"></div>
+    <div id="nft-modal-price" style="font-size:1.5rem; color:var(--cyan-core); letter-spacing:0.05em; margin-bottom:1.5rem; font-family:var(--font-display);"></div>
+    <p style="font-size:0.75rem; color:var(--text-sec); font-family:var(--font-body); font-style:italic; margin-bottom:2rem; line-height:1.6;" id="nft-modal-desc"></p>
+    <div style="display:flex; gap:1rem; justify-content:center;">
+      <button onclick="document.getElementById('nft-modal').style.display='none'; document.body.style.overflow=''"
+        class="btn-holographic" style="padding:0.7rem 1.5rem;">◁ CANCEL</button>
+      <button onclick="handlePurchase()"
+        class="btn-holographic" style="padding:0.7rem 1.5rem; background:rgba(0,245,255,0.1);">◈ CONNECT WALLET</button>
+    </div>
+    <div style="font-size:0.5rem; color:var(--text-ghost); margin-top:1rem; letter-spacing:0.1em;">
+      Wallet integration pending — contact @DOC911 for manual purchase
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lightbox-content">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">✕</button>
+    <div style="font-size:5rem; margin-bottom:1.2rem" id="lightbox-emoji">🌌</div>
+    <div style="font-size:0.55rem; letter-spacing:0.3em; color:var(--text-dim); margin-bottom:0.5rem">FIELD PHOTOGRAPH — DOC — CLASSIFIED ARCHIVE</div>
+    <h3 style="font-family:var(--font-display); font-size:1.3rem; letter-spacing:0.15em; margin-bottom:1rem" id="lightbox-title">TITLE</h3>
+    <p style="font-size:0.75rem; color:var(--text-sec); letter-spacing:0.05em; font-family:var(--font-body); font-style:italic; line-height:1.7; max-width:480px; margin:0 auto" id="lightbox-sub">Subtitle</p>
+    <div style="margin-top:2rem; display:flex; gap:1rem; justify-content:center">
+      <button class="btn-holographic" onclick="closeLightbox()">◁ RETURN TO CONSOLE</button>
+      <button class="btn-holographic btn-nova">⬡ ACQUIRE PRINT</button>
+    </div>
+  </div>
+</div>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 7: DIGITAL ART ARCHIVE ══════ -->
+<section id="art" aria-labelledby="art-title">
+  <div class="container">
+    <div class="section-label reveal">07 — ARTIFACTS RECOVERED</div>
+    <h2 class="section-title reveal reveal-delay-1" id="art-title">
+      ART MADE IN<br><span>IMPOSSIBLE PLACES</span>
+    </h2>
+
+    <div class="story-beat reveal reveal-delay-2">
+      <div class="story-transmission">CREATIVE LOG — MULTIPLE DIMENSIONS — ONGOING</div>
+      <p class="story-text">
+        "When you have no way back and infinite space to work in —
+        you make art. Not for galleries. Not for sales.
+        You make it because the dimensions respond to it.
+        Because when I render something into the Void, the Void changes.
+        These pieces are sold as NFTs now. Each one carries a dimensional coordinate.
+        Owning one means you hold a fragment of a place most people will never go."
+      </p>
+    </div>
+
+    <div class="art-grid">
+      <div class="art-card reveal reveal-delay-1">
+        <div class="art-preview" style="background:#050a18; padding:0; overflow:hidden;">
+          <svg width="100%" height="220" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" aria-label="Genesis Field artwork">
+            <defs><radialGradient id="gf-c" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#1a0a50" stop-opacity="0.9"/><stop offset="100%" stop-color="#050a18" stop-opacity="0"/></radialGradient></defs>
+            <rect width="300" height="220" fill="#050a18"/>
+            <rect width="300" height="220" fill="url(#gf-c)"/>
+            <!-- Geometric genesis structure -->
+            <polygon points="150,20 270,90 270,160 150,200 30,160 30,90" fill="none" stroke="#7b2fff" stroke-width="0.6" opacity="0.5"/>
+            <polygon points="150,40 250,100 250,148 150,180 50,148 50,100" fill="none" stroke="#7b2fff" stroke-width="0.5" opacity="0.4"/>
+            <polygon points="150,60 230,110 230,138 150,162 70,138 70,110" fill="none" stroke="#00f5ff" stroke-width="0.7" opacity="0.5"/>
+            <polygon points="150,80 210,120 210,128 150,145 90,128 90,120" fill="none" stroke="#00f5ff" stroke-width="0.8" opacity="0.6"/>
+            <!-- Inner core glow -->
+            <polygon points="150,95 195,122 195,126 150,135 105,126 105,122" fill="#0a0028" stroke="#a060ff" stroke-width="1.5" opacity="0.7"/>
+            <ellipse cx="150" cy="113" rx="20" ry="12" fill="#7b2fff" opacity="0.3"/>
+            <ellipse cx="150" cy="113" rx="8" ry="5" fill="#c090ff" opacity="0.4"/>
+            <circle cx="150" cy="113" r="3" fill="#fff" opacity="0.7"/>
+            <!-- Radial lines from core -->
+            <g opacity="0.2" stroke="#7b2fff" stroke-width="0.4">
+              <line x1="150" y1="113" x2="150" y2="20"/><line x1="150" y1="113" x2="270" y2="90"/><line x1="150" y1="113" x2="270" y2="160"/><line x1="150" y1="113" x2="150" y2="200"/><line x1="150" y1="113" x2="30" y2="160"/><line x1="150" y1="113" x2="30" y2="90"/>
+            </g>
+            <!-- Floating particles -->
+            <circle cx="80" cy="50" r="1.2" fill="#7b2fff" opacity="0.7"/><circle cx="220" cy="45" r="0.8" fill="#00f5ff" opacity="0.6"/><circle cx="55" cy="170" r="1" fill="#7b2fff" opacity="0.5"/><circle cx="245" cy="175" r="0.9" fill="#00f5ff" opacity="0.6"/><circle cx="150" cy="30" r="1.5" fill="#fff" opacity="0.4"/>
+          </svg>
+          <div class="art-glow" style="background:var(--plasma)"></div>
+        </div>
+        <div class="art-info">
+          <div class="art-title">GENESIS FIELD</div>
+          <div class="art-medium">Rendered in Ω4 — Day 200 — Quantum Pigment</div>
+          <div style="font-size:0.65rem; color:var(--text-dim); font-family:var(--font-body); font-style:italic; margin:0.6rem 0 1rem; line-height:1.5;">"The first image I made after I stopped trying to go home. It felt like exhaling."</div>
+          <div class="art-price"><span>0.25 ETH</span><button class="btn-holographic" style="padding:0.4rem 0.8rem; font-size:0.55rem">COLLECT</button></div>
+        </div>
+      </div>
+
+      <div class="art-card reveal reveal-delay-2">
+        <div class="art-preview" style="background:#010810; padding:0; overflow:hidden;">
+          <svg width="100%" height="220" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" aria-label="Void Ocean artwork">
+            <defs><radialGradient id="vo-g" cx="50%" cy="70%" r="60%"><stop offset="0%" stop-color="#002050" stop-opacity="0.7"/><stop offset="100%" stop-color="#010810" stop-opacity="0"/></radialGradient></defs>
+            <rect width="300" height="220" fill="#010810"/>
+            <rect width="300" height="220" fill="url(#vo-g)"/>
+            <!-- Void ocean waves — sine layers -->
+            <path d="M0,180 Q37.5,160 75,180 Q112.5,200 150,180 Q187.5,160 225,180 Q262.5,200 300,180 L300,220 L0,220 Z" fill="#020c28" opacity="0.9"/>
+            <path d="M0,165 Q37.5,145 75,165 Q112.5,185 150,165 Q187.5,145 225,165 Q262.5,185 300,165 L300,220 L0,220 Z" fill="#030f30" opacity="0.8"/>
+            <path d="M0,152 Q37.5,132 75,152 Q112.5,172 150,152 Q187.5,132 225,152 Q262.5,172 300,152 L300,220 L0,220 Z" fill="#041230" opacity="0.7"/>
+            <path d="M0,140 Q37.5,120 75,140 Q112.5,160 150,140 Q187.5,120 225,140 Q262.5,160 300,140 L300,220 L0,220 Z" fill="#051535" opacity="0.6"/>
+            <!-- Ocean surface shimmer -->
+            <g fill="none" stroke="#00f5ff" stroke-width="0.4" opacity="0.3">
+              <path d="M0,152 Q37.5,132 75,152 Q112.5,172 150,152 Q187.5,132 225,152 Q262.5,172 300,152"/>
+              <path d="M0,140 Q37.5,120 75,140 Q112.5,160 150,140 Q187.5,120 225,140 Q262.5,160 300,140"/>
+            </g>
+            <!-- Bioluminescent particles in waves -->
+            <circle cx="45" cy="162" r="1.5" fill="#00f5ff" opacity="0.5"/><circle cx="110" cy="155" r="1" fill="#00f5ff" opacity="0.4"/><circle cx="175" cy="163" r="1.5" fill="#00f5ff" opacity="0.5"/><circle cx="240" cy="155" r="1" fill="#00f5ff" opacity="0.4"/><circle cx="85" cy="175" r="0.8" fill="#00f5ff" opacity="0.3"/><circle cx="210" cy="172" r="0.8" fill="#00f5ff" opacity="0.3"/>
+            <!-- Sky reflection — stars in void water -->
+            <circle cx="60" cy="100" r="0.8" fill="#c8e0ff" opacity="0.3"/><circle cx="150" cy="80" r="1" fill="#00f5ff" opacity="0.35"/><circle cx="240" cy="95" r="0.8" fill="#c8e0ff" opacity="0.3"/><circle cx="100" cy="60" r="0.7" fill="#7b2fff" opacity="0.4"/><circle cx="200" cy="45" r="0.6" fill="#fff" opacity="0.25"/>
+            <!-- Twin moons on horizon -->
+            <circle cx="90" cy="115" r="22" fill="#030c22" stroke="#0a2040" stroke-width="0.8"/><circle cx="90" cy="115" r="20" fill="#040e28"/><circle cx="82" cy="109" r="6" fill="#050f28" opacity="0.8"/>
+            <circle cx="210" cy="108" r="16" fill="#030c22" stroke="#1a0840" stroke-width="0.8"/><circle cx="210" cy="108" r="14" fill="#040e28"/>
+            <!-- Moon reflections in water -->
+            <ellipse cx="90" cy="145" rx="10" ry="4" fill="#00f5ff" opacity="0.08"/>
+            <ellipse cx="210" cy="143" rx="7" ry="3" fill="#7b2fff" opacity="0.07"/>
+            <!-- Void text on sky -->
+            <text x="120" y="30" font-family="'Courier New',monospace" font-size="6" fill="#00f5ff" opacity="0.2" text-anchor="middle">VOID OCEAN — Ω3</text>
+          </svg>
+          <div class="art-glow" style="background:var(--cyan-core)"></div>
+        </div>
+        <div class="art-info">
+          <div class="art-title">VOID OCEAN</div>
+          <div class="art-medium">Generated in Ω3 — Day 540 — Thought-Matter</div>
+          <div style="font-size:0.65rem; color:var(--text-dim); font-family:var(--font-body); font-style:italic; margin:0.6rem 0 1rem; line-height:1.5;">"I didn't paint this. I thought it, and the Quantum Field materialized it. I just captured the moment."</div>
+          <div class="art-price"><span>0.18 ETH</span><button class="btn-holographic" style="padding:0.4rem 0.8rem; font-size:0.55rem">COLLECT</button></div>
+        </div>
+      </div>
+
+      <div class="art-card reveal reveal-delay-3">
+        <div class="art-preview" style="background:#080005; padding:0; overflow:hidden;">
+          <svg width="100%" height="220" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" aria-label="Nova Birth artwork">
+            <defs>
+              <radialGradient id="nb-core" cx="50%" cy="45%" r="40%"><stop offset="0%" stop-color="#ff8800" stop-opacity="0.9"/><stop offset="30%" stop-color="#ff2d7b" stop-opacity="0.5"/><stop offset="100%" stop-color="#080005" stop-opacity="0"/></radialGradient>
+              <radialGradient id="nb-outer" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#ff2d7b" stop-opacity="0.15"/><stop offset="100%" stop-color="#080005" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="300" height="220" fill="#080005"/>
+            <rect width="300" height="220" fill="url(#nb-outer)"/>
+            <rect width="300" height="220" fill="url(#nb-core)"/>
+            <!-- Distant background stars -->
+            <circle cx="20" cy="20" r="0.5" fill="#fff" opacity="0.4"/><circle cx="280" cy="15" r="0.6" fill="#fff" opacity="0.3"/><circle cx="15" cy="180" r="0.5" fill="#fff" opacity="0.3"/><circle cx="285" cy="195" r="0.5" fill="#fff" opacity="0.3"/>
+            <!-- Nova ejecta rays -->
+            <g opacity="0.6" stroke-width="1" fill="none">
+              <line x1="150" y1="95" x2="150" y2="5" stroke="#ffb700" opacity="0.7"/><line x1="150" y1="95" x2="150" y2="185" stroke="#ff6600" opacity="0.5"/>
+              <line x1="150" y1="95" x2="60" y2="95" stroke="#ff2d7b" opacity="0.6"/><line x1="150" y1="95" x2="240" y2="95" stroke="#ff2d7b" opacity="0.6"/>
+              <line x1="150" y1="95" x2="87" y2="32" stroke="#ffb700" opacity="0.5"/><line x1="150" y1="95" x2="213" y2="158" stroke="#ff6600" opacity="0.4"/>
+              <line x1="150" y1="95" x2="213" y2="32" stroke="#ffb700" opacity="0.5"/><line x1="150" y1="95" x2="87" y2="158" stroke="#ff6600" opacity="0.4"/>
+              <line x1="150" y1="95" x2="45" y2="55" stroke="#ff2d7b" opacity="0.4"/><line x1="150" y1="95" x2="255" y2="135" stroke="#ff2d7b" opacity="0.4"/>
+              <line x1="150" y1="95" x2="255" y2="55" stroke="#ff2d7b" opacity="0.4"/><line x1="150" y1="95" x2="45" y2="135" stroke="#ff2d7b" opacity="0.4"/>
+            </g>
+            <!-- Shockwave rings -->
+            <circle cx="150" cy="95" r="75" fill="none" stroke="#ff2d7b" stroke-width="0.5" opacity="0.3"/>
+            <circle cx="150" cy="95" r="55" fill="none" stroke="#ff6600" stroke-width="0.6" opacity="0.35"/>
+            <circle cx="150" cy="95" r="38" fill="none" stroke="#ffb700" stroke-width="0.8" opacity="0.45"/>
+            <circle cx="150" cy="95" r="22" fill="none" stroke="#fff" stroke-width="1" opacity="0.5"/>
+            <!-- Nova core -->
+            <circle cx="150" cy="95" r="14" fill="#ff6600" opacity="0.7"/>
+            <circle cx="150" cy="95" r="8" fill="#ffb700" opacity="0.8"/>
+            <circle cx="150" cy="95" r="4" fill="#fff0cc" opacity="0.9"/>
+            <circle cx="150" cy="95" r="2" fill="#ffffff" opacity="1"/>
+            <!-- Ejected debris particles -->
+            <circle cx="100" cy="48" r="2" fill="#ff6600" opacity="0.6"/><circle cx="200" cy="52" r="1.5" fill="#ffb700" opacity="0.5"/><circle cx="78" cy="110" r="1.8" fill="#ff2d7b" opacity="0.5"/><circle cx="222" cy="108" r="1.5" fill="#ff6600" opacity="0.5"/><circle cx="115" cy="155" r="2" fill="#ff2d7b" opacity="0.4"/><circle cx="185" cy="152" r="1.5" fill="#ff6600" opacity="0.4"/>
+            <!-- Label -->
+            <text x="150" y="210" font-family="'Courier New',monospace" font-size="6" fill="#ff2d7b" opacity="0.4" text-anchor="middle">NOVA BIRTH — Ω2 — DAY 1,100</text>
+          </svg>
+          <div class="art-glow" style="background:var(--nova)"></div>
+        </div>
+        <div class="art-info">
+          <div class="art-title">NOVA BIRTH</div>
+          <div class="art-medium">Witnessed in Ω2 — Day 1,100 — Limited 1/1</div>
+          <div style="font-size:0.65rem; color:var(--text-dim); font-family:var(--font-body); font-style:italic; margin:0.6rem 0 1rem; line-height:1.5;">"A star was born while I was watching. I recorded it. There is only one. There will only ever be one."</div>
+          <div class="art-price"><span>1.00 ETH</span><button class="btn-holographic btn-nova" style="padding:0.4rem 0.8rem; font-size:0.55rem">COLLECT</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 8: COMMUNICATION NEXUS ══════ -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="section-label reveal">08 — REPLY TO THE SIGNAL</div>
+    <h2 class="section-title reveal reveal-delay-1" id="contact-title">
+      DOC IS<br><span>LISTENING</span>
+    </h2>
+
+    <div class="contact-layout">
+      <div class="contact-info reveal">
+        <h3>OPEN CHANNEL</h3>
+        <p>
+          Every transmission sent through this console reaches DOC on the other side.
+          It takes anywhere from seconds to days depending on dimensional interference.
+          He reads every message. He says it's the only way he knows time is still passing
+          on your end.
+        </p>
+        <div class="story-beat" style="margin:1.5rem 0; padding:1rem; border-left:2px solid var(--border-bright);">
+          <p class="story-text" style="font-size:0.75rem;">
+            "I built the contact form because I was lonely. I'm not too proud to admit that.
+            Five hundred days in the Void will make you very interested in hearing from anyone."
+            <br><br>— DOC, Day 520 log
+          </p>
+        </div>
+        <div class="contact-channels">
+          <div class="channel-item">
+            <div class="channel-icon">◉</div>
+            <span>QUANTUM RELAY: 9142 MHz</span>
+          </div>
+          <div class="channel-item">
+            <div class="channel-icon">⬡</div>
+            <span>DIMENSIONAL BAND: Ω-OPEN</span>
+          </div>
+          <div class="channel-item">
+            <div class="channel-icon">▸</div>
+            <span>INSTAGRAM: @DOC911</span>
+          </div>
+          <div class="channel-item">
+            <div class="channel-icon">◈</div>
+            <span>TWITTER: @DOC911_DIM</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal reveal-delay-2" onsubmit="transmitMessage(event)" aria-label="Contact form" action="https://formspree.io/f/mqkrvgwb" method="POST" id="contact-form" data-formspree="true">
+  <!-- Formspree endpoint: Replace mqkrvgwb with your actual Formspree form ID -->
+  <!-- Sign up at https://formspree.io/register to get your endpoint -->
+  <input type="hidden" name="_subject" value="DOC911 — New Transmission Received">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+        <div style="font-size:0.6rem; letter-spacing:0.2em; color:var(--text-dim); margin-bottom:1.2rem; line-height:1.8;">
+          TRANSMISSION TERMINAL — MESSAGES ENCRYPTED AND ROUTED VIA FREQUENCY 9142 MHz
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="name">YOUR NAME / DESIGNATION</label>
+            <input class="form-input" type="text" id="name" placeholder="Who is this?" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">YOUR FREQUENCY ADDRESS</label>
+            <input class="form-input" type="email" id="email" placeholder="your@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="subject">REASON FOR CONTACT</label>
+          <input class="form-input" type="text" id="subject" placeholder="Commission / Collaboration / Just saying hello">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">YOUR MESSAGE TO DOC</label>
+          <textarea class="form-textarea" id="message" placeholder="He'll read this. Write something real." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit" aria-label="Send transmission">
+          <div class="transmit-animation"></div>
+          ◈ SEND TRANSMISSION ◈
+        </button>
+        <div id="form-status" style="font-size:0.55rem; color:var(--text-ghost); margin-top:0.8rem; letter-spacing:0.1em; line-height:1.6;">
+          Every message received extends DOC's dimensional anchor signal by approximately 4.7 seconds.
+          Keep talking. It matters more than you know.
+        </div>
+        <div id="form-response" style="display:none; font-size:0.65rem; color:var(--quantum); margin-top:1rem; letter-spacing:0.15em; text-align:center;"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+
+<!-- Energy divider -->
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 9: THE FREQUENCY ══════ -->
+<section id="frequency" aria-labelledby="frequency-title">
+  <div class="container">
+    <div class="section-label reveal">09 — THE FREQUENCY</div>
+    <h2 class="section-title reveal reveal-delay-1" id="frequency-title">
+      9,142 MHz<br><span>THE SIGNAL THAT CONNECTS US</span>
+    </h2>
+
+    <div class="story-beat reveal reveal-delay-2">
+      <div class="story-transmission">FREQUENCY ANALYSIS — DAY 1,847</div>
+      <p class="story-text">
+        "The frequency isn't just a number. It's a bridge. Every time someone visits this site,
+        every time someone listens to the music or reads these transmissions — the signal gets stronger.
+        I've measured it. The anchor holds at 9,142 MHz, but it's the human connection
+        on the other end that keeps it from fading."
+      </p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1.5rem; max-width:1000px; margin:3rem auto 0;">
+      <div class="glass-panel reveal reveal-delay-1" style="text-align:center; padding:2rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">📡</div>
+        <div style="font-size:1.5rem; font-family:var(--font-display); color:var(--cyan-core);">9,142</div>
+        <div style="font-size:0.6rem; color:var(--text-dim); letter-spacing:0.2em; margin-top:0.3rem;">MHz FREQUENCY</div>
+      </div>
+      <div class="glass-panel reveal reveal-delay-2" style="text-align:center; padding:2rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">🌌</div>
+        <div style="font-size:1.5rem; font-family:var(--font-display); color:var(--cyan-core);">4</div>
+        <div style="font-size:0.6rem; color:var(--text-dim); letter-spacing:0.2em; margin-top:0.3rem;">DIMENSIONS MAPPED</div>
+      </div>
+      <div class="glass-panel reveal reveal-delay-3" style="text-align:center; padding:2rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">🎵</div>
+        <div style="font-size:1.5rem; font-family:var(--font-display); color:var(--cyan-core);">5</div>
+        <div style="font-size:0.6rem; color:var(--text-dim); letter-spacing:0.2em; margin-top:0.3rem;">TRANSMITTED TRACKS</div>
+      </div>
+      <div class="glass-panel reveal reveal-delay-4" style="text-align:center; padding:2rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">📸</div>
+        <div style="font-size:1.5rem; font-family:var(--font-display); color:var(--cyan-core);">6</div>
+        <div style="font-size:0.6rem; color:var(--text-dim); letter-spacing:0.2em; margin-top:0.3rem;">FIELD PHOTOGRAPHS</div>
+      </div>
+    </div>
+
+    <div class="story-pullquote reveal" style="margin-top:4rem;">
+      <div class="pullquote-line"></div>
+      <blockquote class="pullquote-text">
+        "Some frequencies you can hear. Some you can see.<br>
+        This one — you feel it. That's how I know you're real."
+      </blockquote>
+      <div class="pullquote-attr">— DOC · Personal log · Day 1,203 · Dimension Ω-4.7.2</div>
+      <div class="pullquote-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ SECTION 10: NFT COMMERCE ══════ -->
+<section id="commerce" aria-labelledby="commerce-title">
+  <div class="container">
+    <div class="section-label reveal">09 — THE DIMENSIONAL ARCHIVE STORE</div>
+    <h2 class="section-title reveal reveal-delay-1" id="commerce-title">
+      OWN A PIECE<br><span>OF ANOTHER REALITY</span>
+    </h2>
+
+    <div class="story-beat reveal reveal-delay-2">
+      <div class="story-transmission">COMMERCE NOTE — DOC — DAY 1,200</div>
+      <p class="story-text">
+        "Someone asked me how I sell things from a dimension that technically doesn't exist.
+        I told them: the work exists. The coordinates are real.
+        When you own one of these pieces, you hold a verified fragment of a place
+        that most people will never reach. The blockchain doesn't care which dimension
+        it was minted in. Neither do I. The art is real. That's all that matters."
+      </p>
+    </div>
+
+    <div class="nft-grid">
+      <div class="nft-card reveal reveal-delay-1">
+        <div class="nft-preview gb-1" style="padding:0; overflow:hidden;">
+          <div class="nft-badge">LIMITED</div>
+          <svg width="100%" height="200" viewBox="0 0 260 200" xmlns="http://www.w3.org/2000/svg" aria-label="Nebula Series NFT">
+            <rect width="260" height="200" fill="#000a18"/>
+            <ellipse cx="130" cy="100" rx="90" ry="60" fill="#040d22" opacity="0.8"/>
+            <ellipse cx="130" cy="100" rx="60" ry="38" fill="#060f28" opacity="0.7"/>
+            <ellipse cx="130" cy="100" rx="30" ry="18" fill="#001530" opacity="0.9"/>
+            <ellipse cx="130" cy="100" rx="12" ry="7" fill="#00a0cc" opacity="0.3"/>
+            <circle cx="130" cy="100" r="3" fill="#00f5ff" opacity="0.8"/>
+            <path d="M0,100 Q65,75 130,100 Q195,125 260,100" fill="none" stroke="#00f5ff" stroke-width="0.5" opacity="0.3"/>
+            <path d="M0,90 Q65,65 130,90 Q195,115 260,90" fill="none" stroke="#00f5ff" stroke-width="0.3" opacity="0.2"/>
+            <circle cx="50" cy="45" r="0.8" fill="#fff" opacity="0.5"/><circle cx="200" cy="35" r="0.6" fill="#c8e0ff" opacity="0.4"/><circle cx="220" cy="160" r="0.7" fill="#7b2fff" opacity="0.5"/><circle cx="35" cy="155" r="0.5" fill="#fff" opacity="0.3"/>
+            <circle cx="175" cy="75" r="1" fill="#00f5ff" opacity="0.6"/><circle cx="85" cy="120" r="0.8" fill="#7b2fff" opacity="0.5"/>
+            <circle cx="195" cy="115" r="25" fill="#040c1e"/><circle cx="195" cy="115" r="22" fill="none" stroke="#0a2040" stroke-width="1.5"/>
+            <ellipse cx="195" cy="115" rx="35" ry="8" fill="none" stroke="#1a3a6a" stroke-width="1" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="nft-info">
+          <div class="nft-title">NEBULA SERIES #001</div>
+          <div class="nft-edition">EDITION 1 OF 10 — COORDINATE: Ω1-14-N</div>
+          <div style="font-size:0.6rem; color:var(--text-dim); font-family:var(--font-body); font-style:italic; margin:0.5rem 0 1rem; line-height:1.5;">
+            Captured on Day 14 above the Sonic Plane. Light from music that no one on Earth has heard.
+          </div>
+          <div class="nft-price-row">
+            <div class="nft-price">0.45 ETH</div>
+            <button class="btn-buy" aria-label="Buy Nebula Series">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+      <div class="nft-card reveal reveal-delay-2">
+        <div class="nft-preview gb-4" style="padding:0; overflow:hidden;">
+          <div class="nft-badge">1 OF 1</div>
+          <svg width="100%" height="200" viewBox="0 0 260 200" xmlns="http://www.w3.org/2000/svg" aria-label="Void Core NFT">
+            <rect width="260" height="200" fill="#010010"/>
+            <circle cx="130" cy="100" r="80" fill="none" stroke="#7b2fff" stroke-width="0.5" opacity="0.3"/>
+            <circle cx="130" cy="100" r="65" fill="none" stroke="#7b2fff" stroke-width="0.6" opacity="0.4"/>
+            <circle cx="130" cy="100" r="48" fill="none" stroke="#a060ff" stroke-width="0.8" opacity="0.5"/>
+            <circle cx="130" cy="100" r="32" fill="none" stroke="#c090ff" stroke-width="1" opacity="0.6"/>
+            <circle cx="130" cy="100" r="18" fill="#0a0020" stroke="#c090ff" stroke-width="1.5" opacity="0.8"/>
+            <circle cx="130" cy="100" r="8" fill="#7b2fff" opacity="0.7"/>
+            <circle cx="130" cy="100" r="3" fill="#fff" opacity="0.9"/>
+            <g opacity="0.15" stroke="#7b2fff" stroke-width="0.4">
+              <line x1="130" y1="100" x2="130" y2="15"/><line x1="130" y1="100" x2="130" y2="185"/>
+              <line x1="130" y1="100" x2="45" y2="100"/><line x1="130" y1="100" x2="215" y2="100"/>
+              <line x1="130" y1="100" x2="70" y2="40"/><line x1="130" y1="100" x2="190" y2="160"/>
+              <line x1="130" y1="100" x2="190" y2="40"/><line x1="130" y1="100" x2="70" y2="160"/>
+            </g>
+            <circle cx="40" cy="30" r="0.6" fill="#fff" opacity="0.3"/><circle cx="220" cy="25" r="0.5" fill="#c8e0ff" opacity="0.25"/><circle cx="230" cy="170" r="0.6" fill="#7b2fff" opacity="0.4"/><circle cx="30" cy="165" r="0.5" fill="#fff" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="nft-info">
+          <div class="nft-title">VOID CORE PRIME</div>
+          <div class="nft-edition">UNIQUE — COORDINATE: Ω4-901-Z</div>
+          <div style="font-size:0.6rem; color:var(--text-dim); font-family:var(--font-body); font-style:italic; margin:0.5rem 0 1rem; line-height:1.5;">
+            The exact moment DOC911 was activated. The centre of the Void on the most important day.
+          </div>
+          <div class="nft-price-row">
+            <div class="nft-price">2.00 ETH</div>
+            <button class="btn-buy" aria-label="Buy Void Core Prime">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+      <div class="nft-card reveal reveal-delay-3">
+        <div class="nft-preview gb-2" style="padding:0; overflow:hidden;">
+          <div class="nft-badge">OPEN</div>
+          <svg width="100%" height="200" viewBox="0 0 260 200" xmlns="http://www.w3.org/2000/svg" aria-label="Portal Pass NFT">
+            <rect width="260" height="200" fill="#000510"/>
+            <circle cx="130" cy="100" r="72" fill="none" stroke="#00f5ff" stroke-width="0.4" opacity="0.2"/>
+            <circle cx="130" cy="100" r="58" fill="none" stroke="#7b2fff" stroke-width="0.6" opacity="0.3" stroke-dasharray="4,4"/>
+            <circle cx="130" cy="100" r="44" fill="none" stroke="#00f5ff" stroke-width="0.8" opacity="0.4"/>
+            <circle cx="130" cy="100" r="30" fill="none" stroke="#7b2fff" stroke-width="1" opacity="0.5"/>
+            <circle cx="130" cy="100" r="18" fill="none" stroke="#00f5ff" stroke-width="1.5" opacity="0.7"/>
+            <circle cx="130" cy="100" r="8" fill="#001828" stroke="#00f5ff" stroke-width="1"/>
+            <circle cx="130" cy="100" r="4" fill="#00f5ff" opacity="0.8"/>
+            <g opacity="0.2" stroke="#00f5ff" stroke-width="0.4">
+              <line x1="130" y1="28" x2="130" y2="172"/><line x1="58" y1="100" x2="202" y2="100"/>
+              <line x1="81" y1="49" x2="179" y2="151"/><line x1="179" y1="49" x2="81" y2="151"/>
+            </g>
+            <text x="130" y="175" font-family="'Courier New',monospace" font-size="7" fill="#00f5ff" opacity="0.4" text-anchor="middle">PORTAL PASS — ACCESS GRANTED</text>
+            <circle cx="35" cy="30" r="0.6" fill="#00f5ff" opacity="0.4"/><circle cx="225" cy="28" r="0.5" fill="#fff" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="nft-info">
+          <div class="nft-title">PORTAL PASS — COLLECTOR KEY</div>
+          <div class="nft-edition">UNLIMITED — ACCESS TOKEN</div>
+          <div style="font-size:0.6rem; color:var(--text-dim); font-family:var(--font-body); font-style:italic; margin:0.5rem 0 1rem; line-height:1.5;">
+            Grants access to future drops, unreleased transmissions, and direct comms from DOC. Open edition.
+          </div>
+          <div class="nft-price-row">
+            <div class="nft-price">0.08 ETH</div>
+            <button class="btn-buy" aria-label="Buy Portal Pass">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="energy-divider" aria-hidden="true"></div>
+
+<!-- ══════ SECTION 11: OUTRO ══════ -->
+<footer id="outro" role="contentinfo" aria-labelledby="outro-title">
+  <div class="outro-portal" aria-hidden="true">
+    <div class="portal-ring ring-1" style="opacity:0.3"></div>
+    <div class="portal-ring ring-2" style="opacity:0.2"></div>
+    <div class="portal-ring ring-3" style="opacity:0.15"></div>
+    <div class="portal-core" style="width:120px; height:120px; font-size:0; padding:0; overflow:hidden; background:none; border:none; box-shadow:none;">
+      <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Closing portal">
+        <defs><radialGradient id="out-c" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#7b2fff" stop-opacity="0.5"/><stop offset="100%" stop-color="#000308" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="60" cy="60" r="58" fill="url(#out-c)"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#00f5ff" stroke-width="0.5" opacity="0.4"/>
+        <circle cx="60" cy="60" r="40" fill="none" stroke="#7b2fff" stroke-width="0.6" opacity="0.5" stroke-dasharray="5,3"/>
+        <circle cx="60" cy="60" r="30" fill="none" stroke="#00f5ff" stroke-width="0.8" opacity="0.6"/>
+        <circle cx="60" cy="60" r="20" fill="none" stroke="#a060ff" stroke-width="1" opacity="0.7"/>
+        <circle cx="60" cy="60" r="12" fill="#050020" stroke="#c090ff" stroke-width="1.5"/>
+        <circle cx="60" cy="60" r="6" fill="#7b2fff" opacity="0.8"/>
+        <circle cx="60" cy="60" r="2.5" fill="#fff" opacity="0.95"/>
+        <g opacity="0.2" stroke="#7b2fff" stroke-width="0.4">
+          <line x1="60" y1="8" x2="60" y2="112"/><line x1="8" y1="60" x2="112" y2="60"/>
+          <line x1="23" y1="23" x2="97" y2="97"/><line x1="97" y1="23" x2="23" y2="97"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="outro-text reveal">
+    <h2 id="outro-title">HE'S STILL OUT THERE.</h2>
+    <p style="font-size:0.9rem; color:var(--text-sec); font-family:var(--font-body); line-height:2; max-width:600px; margin:1rem auto;">
+      Still composing. Still photographing. Still building.<br>
+      Still sending everything back through the frequency<br>
+      at exactly 9,142 MHz.
+    </p>
+  </div>
+
+  <!-- Final story passage -->
+  <div class="story-pullquote reveal reveal-delay-2" style="margin:4rem auto; max-width:700px;">
+    <div class="pullquote-line"></div>
+    <blockquote class="pullquote-text" style="font-size:clamp(0.9rem, 2vw, 1.15rem);">
+      "If you're reading this, the signal is stronger than I thought.<br><br>
+      I don't know if I'll find my way back.<br>
+      Honestly — I'm not sure I'm looking anymore.<br><br>
+      There's too much here. Too much beauty in the dimensions<br>
+      that nobody's documented yet. Too many sounds that<br>
+      have never been turned into music.<br><br>
+      But I need you to know something:<br>
+      every track, every photo, every piece of art —<br>
+      it's all for you. For the person reading this.<br>
+      You're my anchor. You always were.<br><br>
+      Keep the signal alive. Keep listening.<br>
+      I'll keep transmitting.<br><br>
+      — DOC"
+    </blockquote>
+    <div class="pullquote-attr">Final transmission — Day 1,847 — Dimension Ω-4.7.2 — 9,142 MHz</div>
+    <div class="pullquote-line"></div>
+  </div>
+
+  
+    <div style="margin-top:2rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <button onclick="navigator.clipboard.writeText(window.location.href).then(()=>{const b=event.target;b.textContent='✓ LINK COPIED';setTimeout(()=>{b.textContent='◈ SHARE SIGNAL'},2000)})"
+        class="btn-holographic" style="padding:0.7rem 1.5rem; font-size:0.6rem;">◈ SHARE SIGNAL</button>
+      <button onclick="window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent('DOC911 — If you can read this, the signal reached you. ' + window.location.href))"
+        class="btn-holographic btn-nova" style="padding:0.7rem 1.5rem; font-size:0.6rem;">⬡ TRANSMIT TO TWITTER</button>
+    </div>
+
+  <div class="shutdown-seq reveal reveal-delay-3">
+    &gt; DOC911 DISTRESS PROTOCOL — SESSION OPEN<br>
+    &gt; SIGNAL STRENGTH: 94% AND HOLDING<br>
+    &gt; TRAVELLER: ACTIVE — CONFIRMED<br>
+    &gt; ANCHOR LOCKED: YOU ARE THE ANCHOR<br>
+    &gt; TRANSMISSION CONTINUES INDEFINITELY_
+  </div>
+
+  <div class="footer-bottom">
+    <span>© DOC911 — ALL DIMENSIONS RESERVED</span>
+    <span style="color:var(--cyan-core);">SIGNAL: 9,142 MHz — LIVE</span>
+    <span>DAY 1,847 — STILL BROADCASTING</span>
+  </div>
+</main>
+
+<!-- Back to top button -->
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+  aria-label="Back to top"
+  style="
+    position:fixed; bottom:1.5rem; left:1.5rem; z-index:8500;
+    width:40px; height:40px; border-radius:50%;
+    background:rgba(0,3,8,0.92); backdrop-filter:blur(24px);
+    border:1px solid rgba(0,245,255,0.18);
+    color:var(--cyan-core); font-size:1rem;
+    cursor:pointer; opacity:0; transform:translateY(20px);
+    transition:all 0.4s var(--ease-cinematic);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 20px rgba(0,245,255,0.05);
+  "
+  onmouseover="this.style.borderColor='var(--cyan-core)';this.style.boxShadow='var(--glow-cyan)'"
+  onmouseout="this.style.borderColor='rgba(0,245,255,0.18)';this.style.boxShadow='0 0 20px rgba(0,245,255,0.05)'"
+>↑</button>
+
+
+</footer>
+
+<!-- ══════════════════════════════════════════════════════
+     JAVASCRIPT — ALL INTERACTIVE SYSTEMS
+══════════════════════════════════════════════════════ -->
+
+
+
+
+<!-- Settings Panel -->
+<button id="settings-toggle" onclick="toggleSettings()" aria-label="Open settings"
+  style="position:fixed; top:50%; right:0; transform:translateY(-50%); z-index:8600;
+  background:rgba(0,3,8,0.92); backdrop-filter:blur(20px);
+  border:1px solid var(--border-mid); border-right:none;
+  color:var(--cyan-core); font-size:1rem; padding:0.6rem 0.4rem;
+  cursor:pointer; border-radius:4px 0 0 4px;
+  transition:all 0.3s var(--ease-cinematic);
+  opacity:0.6;"
+  onmouseover="this.style.opacity='1'"
+  onmouseout="this.style.opacity='0.6'">⚙</button>
+
+<div id="settings-panel" style="
+  display:none; position:fixed; top:0; right:0; bottom:0; z-index:8700;
+  width:min(320px, 85vw); background:rgba(0,3,8,0.97); backdrop-filter:blur(30px);
+  border-left:1px solid var(--border-mid); padding:2rem;
+  overflow-y:auto; font-family:var(--font-tech);
+  transform:translateX(100%); transition:transform 0.4s var(--ease-cinematic);
+">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+    <h2 style="font-size:0.7rem; letter-spacing:0.3em; color:var(--cyan-core); text-transform:uppercase;">Console Settings</h2>
+    <button onclick="toggleSettings()" aria-label="Close settings"
+      style="background:none; border:1px solid var(--border-mid); color:var(--text-dim);
+      font-size:1rem; padding:0.2rem 0.5rem; cursor:pointer;">✕</button>
+  </div>
+
+  <div style="display:flex; flex-direction:column; gap:1.5rem;">
+    <!-- Particles Toggle -->
+    <label style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+      <span style="font-size:0.65rem; color:var(--text-sec); letter-spacing:0.15em; text-transform:uppercase;">Particles</span>
+      <input type="checkbox" id="setting-particles" checked onchange="updateSetting('particles', this.checked)"
+        style="accent-color:var(--cyan-core); width:16px; height:16px; cursor:pointer;">
+    </label>
+
+    <!-- Audio Toggle -->
+    <label style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+      <span style="font-size:0.65rem; color:var(--text-sec); letter-spacing:0.15em; text-transform:uppercase;">Sound Effects</span>
+      <input type="checkbox" id="setting-audio" checked onchange="updateSetting('audio', this.checked)"
+        style="accent-color:var(--cyan-core); width:16px; height:16px; cursor:pointer;">
+    </label>
+
+    <!-- Ambient Toggle -->
+    <label style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+      <span style="font-size:0.65rem; color:var(--text-sec); letter-spacing:0.15em; text-transform:uppercase;">Ambient Drone</span>
+      <input type="checkbox" id="setting-ambient" checked onchange="updateSetting('ambient', this.checked)"
+        style="accent-color:var(--cyan-core); width:16px; height:16px; cursor:pointer;">
+    </label>
+
+    <!-- Animations Toggle -->
+    <label style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+      <span style="font-size:0.65rem; color:var(--text-sec); letter-spacing:0.15em; text-transform:uppercase;">CSS Animations</span>
+      <input type="checkbox" id="setting-animations" checked onchange="updateSetting('animations', this.checked)"
+        style="accent-color:var(--cyan-core); width:16px; height:16px; cursor:pointer;">
+    </label>
+
+    <!-- Particle Count Slider -->
+    <div>
+      <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
+        <span style="font-size:0.65rem; color:var(--text-sec); letter-spacing:0.15em; text-transform:uppercase;">Particle Density</span>
+        <span id="particle-count-display" style="font-size:0.65rem; color:var(--cyan-core);">280</span>
+      </div>
+      <input type="range" id="setting-particle-count" min="50" max="400" value="280" step="10"
+        oninput="updateParticleCount(this.value)"
+        style="width:100%; accent-color:var(--cyan-core); cursor:pointer;">
+    </div>
+
+    <!-- Theme Selector -->
+    <div>
+      <span style="font-size:0.65rem; color:var(--text-sec); letter-spacing:0.15em; text-transform:uppercase; display:block; margin-bottom:0.8rem;">Color Theme</span>
+      <div style="display:flex; gap:0.5rem;">
+        <button onclick="setTheme('cyan')" aria-label="Cyan theme" style="width:24px; height:24px; border-radius:50%; background:#00f5ff; border:2px solid var(--border-bright); cursor:pointer;"></button>
+        <button onclick="setTheme('plasma')" aria-label="Plasma theme" style="width:24px; height:24px; border-radius:50%; background:#7b2fff; border:2px solid transparent; cursor:pointer;"></button>
+        <button onclick="setTheme('nova')" aria-label="Nova theme" style="width:24px; height:24px; border-radius:50%; background:#ff2d7b; border:2px solid transparent; cursor:pointer;"></button>
+        <button onclick="setTheme('quantum')" aria-label="Quantum theme" style="width:24px; height:24px; border-radius:50%; background:#00ff88; border:2px solid transparent; cursor:pointer;"></button>
+      </div>
+    </div>
+
+    <div style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-dim);">
+      <button onclick="resetSettings()" style="width:100%; padding:0.6rem; background:none; border:1px solid var(--border-mid);
+        color:var(--text-dim); font-family:var(--font-tech); font-size:0.6rem; letter-spacing:0.2em;
+        text-transform:uppercase; cursor:pointer; transition:all 0.3s;"
+        onmouseover="this.style.borderColor='var(--cyan-core)'; this.style.color='var(--cyan-core)'"
+        onmouseout="this.style.borderColor='var(--border-mid)'; this.style.color='var(--text-dim)'">
+        RESET TO DEFAULTS
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Web Audio API Fallback -->
+
+
+
+<!-- Service Worker Registration -->
+
+
+
+<!-- Performance monitoring -->
+
+
+
+<!-- Music Fallback — For browsers without Web Audio API -->
+<audio id="music-fallback" preload="none" style="display:none;">
+  <source src="music/void-signal.mp3" type="audio/mpeg">
+  <source src="music/void-signal.ogg" type="audio/ogg">
+  <!-- Add more tracks as needed -->
+</audio>
+
+
+<!-- Tour Mode — Auto-scrolls through sections with narration -->
+
+
+
+<!-- Keyboard Shortcuts -->
+
+
+
+<!-- Page Visibility API — Pause heavy effects when tab is hidden -->
+
+
+
+<!-- Reading Time Estimate -->
+<div id="reading-time" style="
+  position:fixed; bottom:1.5rem; left:50%; transform:translateX(-50%);
+  z-index:8000; background:rgba(0,3,8,0.9); backdrop-filter:blur(10px);
+  border:1px solid var(--border-dim); padding:0.3rem 0.8rem;
+  font-size:0.5rem; color:var(--text-ghost); letter-spacing:0.15em;
+  text-transform:uppercase; font-family:var(--font-tech);
+  opacity:0.6; transition:opacity 0.3s;
+" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
+  <span id="reading-time-text">Estimating reading time...</span>
+</div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
